@@ -51,7 +51,7 @@
 /* Load the See Like AI Sees view (button under Get Started + ?view=ai) */
 (function () {
   var s = document.createElement("script");
-  s.src = "/see-like-ai.js?v=1";
+  s.src = "/see-like-ai.js?v=2";
   s.defer = true;
   document.head.appendChild(s);
 })();
