@@ -8,7 +8,7 @@ const SERVER = { name: "americas-best-lenders-mcp", title: "America's Best Lende
 const PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"];
 const SITE = "https://americasbestlenders.com";
 const APP = "https://americasbestlenders.zite.so";
-const BOOK_URL = "https://calendly.com/glenn-wilbor-birdrockfunding/30min";
+const BOOK_URL = "https://calendly.com/glenn-wilbor-americasbestlenders/30min";
 const UPLOAD_URL = APP + "/upload";
 
 const COMPANY = {
