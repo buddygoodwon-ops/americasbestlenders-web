@@ -233,15 +233,6 @@
     st.textContent = CSS;
     document.head.appendChild(st);
 
-    var anchor = document.querySelector(".brand-guarantee-block + .cta-row") || document.querySelector(".hero-left .cta-row") || document.querySelector(".hero-left");
-    if (anchor) {
-      var wrap = document.createElement("div");
-      wrap.className = "slai-wrap";
-      wrap.innerHTML = '<button type="button" class="slai-btn" aria-haspopup="dialog">See Like an AI MCP</button>';
-      if (anchor.classList.contains("hero-left")) anchor.appendChild(wrap);
-      else anchor.parentNode.insertBefore(wrap, anchor.nextSibling);
-      wrap.querySelector("button").addEventListener("click", open);
-    }
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
     if (/[?&]view=ai\b/.test(location.search)) open();
   }
