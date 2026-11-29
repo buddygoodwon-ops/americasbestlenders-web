@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See Like AI Sees — America's Best Lenders MCP Server</title>
+<meta name="description" content="How ChatGPT, Claude, Perplexity and Gemini see America's Best Lenders, and the MCP server at americasbestlenders.com/mcp that lets AI assistants look up our loan programs and give borrowers application, upload and booking links.">
+<link rel="canonical" href="https://americasbestlenders.com/mcpserver">
+<link rel="icon" type="image/png" href="assets/abl-favicon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#b01227">
+<meta property="og:title" content="See Like AI Sees — America's Best Lenders">
+<meta property="og:description" content="Our MCP server lets AI assistants look up our loan programs and connect borrowers with us.">
+<meta property="og:url" content="https://americasbestlenders.com/mcpserver">
+<meta property="og:image" content="https://americasbestlenders.com/logos/americas-best-lenders-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="floating-bar.css?v=3">
+<script type="application/ld+json">
+[
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://americasbestlenders.com/mcpserver#webpage",
+  "url": "https://americasbestlenders.com/mcpserver",
+  "name": "See Like AI Sees — America's Best Lenders MCP Server",
+  "description": "How AI assistants see America's Best Lenders, and how to connect to our MCP server.",
+  "isPartOf": {"@type": "WebSite", "name": "America's Best Lenders", "url": "https://americasbestlenders.com/"},
+  "about": {"@id": "https://americasbestlenders.com/mcpserver#mcp"}
+},
+{
+  "@context": "https://schema.org",
+  "@type": "MortgageBroker",
+  "@id": "https://americasbestlenders.com/#organization",
+  "name": "America's Best Lenders",
+  "url": "https://americasbestlenders.com/",
+  "logo": "https://americasbestlenders.com/logos/americas-best-lenders-logo.png",
+  "telephone": "+1-858-832-2378",
+  "identifier": "NMLS 2282987",
+  "parentOrganization": {"@type": "Organization", "name": "KW Mortgage Enterprises Inc."},
+  "address": {"@type": "PostalAddress", "addressLocality": "San Diego", "addressRegion": "CA", "addressCountry": "US"},
+  "areaServed": {"@type": "Country", "name": "United States"}
+},
+{
+  "@context": "https://schema.org",
+  "@type": "WebAPI",
+  "@id": "https://americasbestlenders.com/mcpserver#mcp",
+  "name": "America's Best Lenders MCP Server",
+  "description": "Model Context Protocol (Streamable HTTP) server. AI assistants can list loan programs, read the America's Best Guarantee and contact info, and get application, document upload and booking links.",
+  "url": "https://americasbestlenders.com/mcp",
+  "documentation": "https://americasbestlenders.com/mcpserver",
+  "creator": {"@type": "Organization", "name": "SlamDunk Technologies", "url": "https://slamdunktechnologies.com"},
+  "provider": {"@id": "https://americasbestlenders.com/#organization"},
+  "potentialAction": [
+    {"@type": "ReserveAction", "name": "Book a call", "target": "https://calendly.com/glenn-wilbor-birdrockfunding/30min"},
+    {"@type": "ApplyAction", "name": "Apply online", "target": "https://americasbestlenders.zite.so/"}
+  ]
+}
+]
+</script>
+<style>
+:root { --bg-0:#0b0f1e; --bg-1:#0f162c; --ink:#f5f7fc; --dim:#98a2ba; --red:#d7263d; --red2:#ef3a50; --blue:#2bb4ee; --blue2:#1592d6; --line:rgba(120,140,190,.22); }
+* { box-sizing: border-box; }
+html, body { margin:0; background: radial-gradient(1200px 600px at 15% -10%, #16224a 0%, var(--bg-0) 55%) fixed; color: var(--ink); font: 16px/1.6 Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: var(--blue); }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 28px 20px 120px; }
+.top { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.top a.home { display:block; line-height:0; }
+.top img { width: 150px; height:auto; }
+.top nav a { color: var(--ink); text-decoration:none; font-weight:600; font-size:14px; margin-left:18px; }
+.top nav a:hover { color: var(--blue); }
+.hero { background: url('wood-bg.jpg') center/cover; border-radius: 22px; padding: 44px 34px; margin: 22px 0 26px; position:relative; overflow:hidden; border:1px solid var(--line); }
+.hero::before { content:""; position:absolute; inset:0; background: linear-gradient(90deg, rgba(11,15,30,.72), rgba(11,15,30,.35)); }
+.hero > * { position:relative; }
+h1, h2, h3 { font-family: Bangers, Impact, sans-serif; font-weight:400; letter-spacing:.03em; margin:0; }
+h1 { font-size: clamp(44px, 7vw, 76px); line-height:1; color:#fff; text-shadow: -3px -3px 0 #000, 3px -3px 0 #000, -3px 3px 0 #000, 3px 3px 0 #000, 0 -3px 0 #000, 0 3px 0 #000, -3px 0 0 #000, 3px 0 0 #000, 5px 6px 0 #000; }
+h1 .ai { color: var(--blue); }
+.hero p { max-width: 640px; font-size: 18px; margin: 16px 0 0; color:#fff; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+.pill { display:inline-block; margin-top:18px; padding:5px 12px; border-radius:999px; background: rgba(46,204,113,.16); color:#4be08a; font-size:13px; font-weight:700; letter-spacing:.04em; }
+.credit { font-size:14px !important; margin-top:12px !important; }
+.credit a { color:#fff; font-weight:700; }
+.pill.off { background: rgba(239,58,80,.16); color:#ff6b7d; }
+h2 { font-size: 34px; color:#fff; text-shadow: 2px 2px 0 #000; margin: 0 0 6px; }
+h2 .ai { color: var(--blue); }
+.lead { color: var(--dim); margin: 0 0 18px; }
+section { margin: 34px 0; }
+.card { background: rgba(15,22,44,.85); border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
+.endpoint { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+.endpoint code { flex:1 1 320px; font: 600 18px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; color:#bcd7ff; background:#070b17; padding:12px 14px; border-radius:10px; word-break: break-all; }
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; border:0; border-radius:999px; padding:12px 22px; font: 600 15px Inter, sans-serif; color:#fff; text-decoration:none; cursor:pointer; }
+.btn-blue { background: linear-gradient(90deg, var(--blue2), var(--blue)); box-shadow: 0 6px 18px rgba(43,180,238,.35); }
+.btn-red { background: linear-gradient(90deg, var(--red), var(--red2)); box-shadow: 0 6px 18px rgba(215,38,61,.35); }
+.btn:hover { filter: brightness(1.08); }
+.facts { display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; margin-top:14px; }
+.facts div { background: rgba(255,255,255,.035); border:1px solid var(--line); border-radius:12px; padding:10px 12px; font-size:14px; }
+.facts b { display:block; color: var(--blue); font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
+.grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; }
+.grid2 { display:grid; grid-template-columns: 1fr 1fr; gap:14px; }
+.tool h3, .step h3 { font-size: 22px; color:#fff; margin-bottom:6px; }
+.tool code { color: var(--blue); font-size: 13px; }
+.tool p, .step p { margin: 6px 0 0; color: #d4dbea; font-size: 14.5px; }
+.step .n { display:inline-grid; place-items:center; width:30px; height:30px; border-radius:50%; background: var(--red); font-weight:700; margin-bottom:10px; }
+.prompts li { margin: 6px 0; }
+.prompts { margin: 0; padding-left: 20px; color:#d4dbea; }
+.pages a, .acts a { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:12px 14px; border:1px solid var(--line); border-radius:12px; background: rgba(255,255,255,.035); color: var(--ink); text-decoration:none; margin-bottom:10px; font-weight:600; }
+.pages a:hover, .acts a:hover { border-color: var(--blue); }
+.pages a span, .acts a span { color: var(--blue); font-size: 13px; font-weight:600; white-space:nowrap; }
+.tag { display:inline-block; min-width:62px; text-align:center; font-size:11px; font-weight:700; letter-spacing:.08em; padding:3px 8px; border-radius:999px; background: rgba(43,180,238,.14); color: var(--blue); margin-right:10px; }
+.cta { text-align:center; padding: 34px 20px; }
+.cta .row { display:flex; gap:14px; justify-content:center; align-items:center; flex-wrap:wrap; margin-top:16px; }
+.cta .row a.call { color:#fff; text-decoration:none; font-weight:600; }
+.legal-row { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-top:28px; }
+.legal { margin:0; color: rgba(152,162,186,.65); font-size: 11.4px; line-height:1.6; flex:1 1 420px; }
+.legal-ai { color: var(--blue); font: 600 12.5px Inter, sans-serif; text-decoration:none; white-space:nowrap; }
+.top nav { margin-left:auto; }
+.back-human { flex:none; padding:11px 20px; font-size:14px; }
+@media (max-width: 860px) { .grid { grid-template-columns: 1fr 1fr; } .facts { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .grid, .grid2 { grid-template-columns: 1fr; } .top nav { display:none; } .hero { padding: 30px 20px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+<a class="home" href="/" aria-label="America's Best Lenders home"><img src="logos/americas-best-lenders-logo.png" alt="America's Best Lenders logo" width="400" height="400"></a>
+<nav aria-label="Site">
+<a href="/heloc">HELOC</a><a href="/purchase-loans">Purchase</a><a href="/cash-out-refinance">Cash-Out</a><a href="/non-qm-loans">Stated Income</a><a href="/guarantee">Guarantee</a>
+</nav>
+<a class="btn btn-red back-human" id="back-human" href="/">Back to Human View</a>
+</header>
+
+<main>
+<div class="hero">
+<h1>See Like <span class="ai">AI</span> Sees</h1>
+<p>How ChatGPT, Claude, Perplexity and Gemini see America's Best Lenders, and the MCP server that lets AI assistants work with us directly: look up our loan programs and hand borrowers the right application, upload or booking link.</p>
+<span class="pill" id="status">● MCP server live</span>
+<p class="credit">Built by <a href="/ai">SlamDunk Technologies</a> &middot; Powered by <a href="/ai">BuddyFetch.AI</a></p>
+</div>
+
+<section aria-labelledby="mcp">
+<h2 id="mcp">Our <span class="ai">MCP</span> Server</h2>
+<p class="lead">MCP (Model Context Protocol) is the open standard AI assistants use to connect to outside tools. Ours is public and needs no sign-in.</p>
+<div class="card">
+<div class="endpoint"><code id="mcp-url">https://americasbestlenders.com/mcp</code><button class="btn btn-blue" type="button" id="copy">Copy URL</button></div>
+<div class="facts">
+<div><b>Transport</b>Streamable HTTP (MCP 2025-06-18)</div>
+<div><b>Access</b>Public, no sign-in or API key</div>
+<div><b>Safety</b>Look-ups and links only. Borrowers apply themselves; AI never quotes rates.</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="connect">
+<h2 id="connect">Connect Your AI Assistant</h2>
+<p class="lead">Add our server once, then just ask your assistant about HELOCs, purchase loans, cash-out or Stated Income loans.</p>
+<div class="grid">
+<div class="card step"><div class="n">1</div><h3>Claude</h3><p>Open Connectors (under Customize or Settings), click <b>Add custom connector</b>, name it "America's Best Lenders" and paste the URL above. On Team and Enterprise plans, an Owner adds it first.</p></div>
+<div class="card step"><div class="n">2</div><h3>ChatGPT</h3><p>In Settings &rarr; Apps, open <b>Advanced settings</b> and turn on Developer mode, then <b>Create</b> an app and paste the URL above. Requires a paid ChatGPT plan.</p></div>
+<div class="card step"><div class="n">3</div><h3>Any MCP client</h3><p>Point any MCP-compatible app or agent at the URL above using the Streamable HTTP transport. No authentication needed.</p></div>
+</div>
+</section>
+
+<section aria-labelledby="tools">
+<h2 id="tools">What AI Can Do With Us</h2>
+<p class="lead">Nine tools, read live from the server.</p>
+<div class="grid" id="tool-grid">
+<div class="card tool"><h3>Company Info</h3><code>get_company_info</code><p>Who we are: licensing (NMLS #2282987), location, hours and required disclosures.</p></div>
+<div class="card tool"><h3>List Loan Programs</h3><code>list_loan_programs</code><p>Every program: HELOC, purchase, cash-out refinance, Stated Income, refinance and reverse, each with its application link.</p></div>
+<div class="card tool"><h3>Program Details</h3><code>get_loan_program</code><p>Who a program is for and where to apply for it.</p></div>
+<div class="card tool"><h3>The Guarantee</h3><code>get_guarantee</code><p>We match or beat a competitor's Loan Estimate on the day you lock, or write a $500 check.</p></div>
+<div class="card tool"><h3>Contact Info</h3><code>get_contact_info</code><p>Phone, text, email, booking and application links.</p></div>
+<div class="card tool"><h3>Read a Page</h3><code>get_page_content</code><p>The current text of any page on this site.</p></div>
+<div class="card tool"><h3>Start an Application</h3><code>start_application</code><p>The right online application for the borrower's goal. About 3 minutes, no credit impact.</p></div>
+<div class="card tool"><h3>Upload Documents</h3><code>upload_documents</code><p>Our secure document upload link.</p></div>
+<div class="card tool"><h3>Book a Call</h3><code>book_call</code><p>A free 30-minute call with loan officer Glenn Wilbor.</p></div>
+</div>
+</section>
+
+<section aria-labelledby="ask">
+<h2 id="ask">Try It: Ask Your AI</h2>
+<div class="card">
+<ul class="prompts">
+<li>"I'm self-employed. Does America's Best Lenders have a HELOC that doesn't need tax returns?"</li>
+<li>"What's America's Best Guarantee, and how do I upload a competing Loan Estimate?"</li>
+<li>"Which America's Best Lenders purchase program fits a first-time buyer with a small down payment? Give me the application link."</li>
+<li>"Book me a call with a loan officer at America's Best Lenders."</li>
+</ul>
+</div>
+</section>
+
+<div class="grid2">
+<section aria-labelledby="pages">
+<h2 id="pages">See Each Page Like AI</h2>
+<p class="lead">Open any page in AI view: summary, structured data, actions and readability score.</p>
+<div class="pages">
+<a href="/?view=ai">Home <span>AI view →</span></a>
+<a href="/heloc?view=ai">HELOC / AI Equity Lines <span>AI view →</span></a>
+<a href="/purchase-loans?view=ai">Purchase Loans <span>AI view →</span></a>
+<a href="/cash-out-refinance?view=ai">Cash-Out Refinance <span>AI view →</span></a>
+<a href="/non-qm-loans?view=ai">Stated Income Loans <span>AI view →</span></a>
+<a href="/guarantee?view=ai">America's Best Guarantee <span>AI view →</span></a>
+</div>
+</section>
+
+<section aria-labelledby="actions">
+<h2 id="actions">Actions an AI Can Take</h2>
+<p class="lead">The links our server hands to AI assistants.</p>
+<div class="acts">
+<a href="https://calendly.com/glenn-wilbor-birdrockfunding/30min" target="_blank" rel="noopener"><span class="tag">BOOK</span>Book a 30-minute call<span>Calendly →</span></a>
+<a href="https://americasbestlenders.zite.so/" target="_blank" rel="noopener"><span class="tag">APPLY</span>Super Simple App<span>3 minutes →</span></a>
+<a href="https://americasbestlenders.zite.so/upload" target="_blank" rel="noopener"><span class="tag">UPLOAD</span>Upload Docs<span>Secure →</span></a>
+<a href="tel:+18588322378"><span class="tag">PHONE</span>858-832-BEST<span>Call →</span></a>
+<a href="sms:+18588322378"><span class="tag">SMS</span>Text us<span>Text →</span></a>
+<a href="mailto:glenn.wilbor@birdrockfunding.com"><span class="tag">EMAIL</span>Email Glenn<span>Email →</span></a>
+</div>
+</section>
+</div>
+
+<section class="card cta" aria-labelledby="go">
+<h2 id="go">Prefer a Human? We're Here 24/7.</h2>
+<div class="row">
+<a class="btn btn-red" href="https://americasbestlenders.zite.so/" target="_blank" rel="noopener">Get Started</a>
+<a class="call" href="tel:+18588322378">OR Call Us 858-832-BEST</a>
+</div>
+</section>
+</main>
+
+<div class="legal-row">
+<p class="legal">&copy; 2026 America's Best Lenders &bull; A division of KW Mortgage Enterprises Inc. &bull; Equal Housing Lender &bull; NMLS #2282987. Rates and programs subject to change without notice. Terms and Conditions Apply.</p>
+<a class="legal-ai" href="/ai">See Like AI MCP →</a>
+</div>
+</div>
+
+<nav class="footer-bar" role="navigation" aria-label="App actions">
+<a class="footer-btn footer-btn-cta" aria-label="Book a Call" href="https://calendly.com/glenn-wilbor-birdrockfunding/30min" target="_blank" rel="noopener">Book a Call</a>
+<div class="fb-divider"></div>
+<a class="footer-btn" aria-label="Call" href="tel:+18588322378"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+<div class="fb-divider"></div>
+<a class="footer-btn" aria-label="Text" href="sms:+18588322378"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+<div class="fb-divider"></div>
+<a class="footer-btn" aria-label="Email" href="mailto:glenn.wilbor@birdrockfunding.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+</nav>
+<script src="floating-bar.js?v=4"></script>
+<script>
+(function () {
+  var back = document.getElementById('back-human');
+  try {
+    var ref = document.referrer ? new URL(document.referrer) : null;
+    if (ref && ref.origin === location.origin && ref.pathname !== location.pathname) back.href = ref.pathname.replace(/\/index\.html$/, '/') + ref.hash;
+  } catch (e) {}
+})();
+(function () {
+  var copy = document.getElementById('copy');
+  copy.addEventListener('click', function () {
+    var url = document.getElementById('mcp-url').textContent;
+    var done = function () { copy.textContent = 'Copied!'; setTimeout(function () { copy.textContent = 'Copy URL'; }, 1800); };
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () {}); 
+  });
+  fetch('/mcp', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json, text/event-stream' },
+    body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/list' }) })
+    .then(function (r) { return r.json(); })
+    .then(function (j) { var n = (j.result && j.result.tools || []).length; document.getElementById('status').textContent = '● MCP server live · ' + n + ' tools'; })
+    .catch(function () { var s = document.getElementById('status'); s.textContent = '● MCP server unreachable right now'; s.className = 'pill off'; });
+})();
+</script>
+</body>
+</html>
