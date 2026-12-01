@@ -1,2 +1,4 @@
 /mpcserver /mcpserver 301
 /mcp-server /mcpserver 301
+/status https://abl-loan-status.buddygoodwon.workers.dev/ 302
+/loan-status https://abl-loan-status.buddygoodwon.workers.dev/ 302
