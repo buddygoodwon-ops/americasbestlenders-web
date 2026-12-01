@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loan Status — America's Best Lenders (design)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg-0:#0b0f1e;--bg-1:#0f162c;--ink:#f5f7fc;--dim:#98a2ba;--red:#d7263d;--red2:#ef3a50;--blue:#4f8ef7;--line:rgba(120,140,190,.28)}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:var(--ink);min-height:100vh;padding-bottom:90px;background:#2b1d13}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(20,12,6,.42),rgba(20,12,6,.42)),#2b1d13 url('/wood-bg.jpg') center/cover}
+.topbar{display:flex;justify-content:center;padding:28px 20px 6px}
+.topbar img{filter:drop-shadow(0 6px 14px rgba(0,0,0,.55));width:220px;max-width:62vw;height:auto;display:block}
+.wrap{max-width:520px;margin:0 auto;padding:10px 16px 24px}
+.card{background:rgba(11,15,30,.86);border:1px solid rgba(255,255,255,.12);box-shadow:0 14px 40px rgba(0,0,0,.45);border-radius:18px;padding:20px 18px}
+h2{font-family:'Space Grotesk',sans-serif;font-size:22px;margin:0 0 4px}
+.muted{color:var(--dim);font-size:14px;margin:0}
+.progress{margin:16px 0 6px;height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.progress b{display:block;height:100%;background:linear-gradient(90deg,#f5b82e,#ffd86b);border-radius:99px}
+.count{font-size:13px;color:var(--dim);margin:0 0 16px}
+.count strong{color:var(--ink)}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.step{display:flex;align-items:center;gap:14px;min-height:58px;padding:12px 16px;border-radius:14px;border:1.5px solid var(--line);background:rgba(255,255,255,.03);color:var(--dim)}
+.step .mk{flex:0 0 30px;height:30px;border-radius:50%;border:2px solid rgba(152,162,186,.55);display:grid;place-items:center;font:700 13px 'Inter',sans-serif;color:var(--dim)}
+.step .lbl{flex:1;font-weight:600;font-size:16px;line-height:1.25}
+.step .sub{display:block;font-weight:500;font-size:13px;margin-top:2px;opacity:.85}
+.step.done{background:linear-gradient(135deg,#1fa84f,#0f7a36);border-color:transparent;color:#fff;box-shadow:0 6px 18px rgba(20,140,60,.3)}
+.step.done .mk{background:#fff;border-color:#fff;color:#0f7a36}
+.step.done .mk svg{width:16px;height:16px}
+.info{margin-top:16px;display:grid;gap:0;border-top:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.row span:first-child{color:var(--dim)}
+.row a{color:var(--blue);text-decoration:none}
+.updated{font-size:12px;color:var(--dim);text-align:center;margin:14px 0 0}
+.signout{display:block;margin:16px auto 0;background:none;border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:10px 22px;font:600 14px 'Inter',sans-serif}
+.abl-fab{position:fixed;align-items:center;left:0;right:0;bottom:0;display:flex;gap:10px;justify-content:center;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(20,12,6,0) 0%,rgba(20,12,6,.85) 45%,rgba(20,12,6,.95) 100%)}
+.abl-fab-btn{flex:1;height:48px;box-sizing:border-box;line-height:1;margin:0;max-width:250px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 16px;border-radius:999px;border:0;font-size:15px;font-weight:600;text-decoration:none;color:#fff;font-family:'Inter',sans-serif}
+.abl-call{background:linear-gradient(135deg,#b01227,#6e0c19)}
+.abl-chat{background:linear-gradient(135deg,#2a8ef7,#5a7cf7)}
+.abl-call span{filter:brightness(0) invert(1)}
+.note{max-width:520px;margin:0 auto 10px;padding:0 16px;font-size:12px;color:#ffcf5a;text-align:center}
+</style>
+</head>
+<body>
+<header class="topbar"><img src="/assets/americas-best-lenders-logo.png" alt="America's Best Lenders"></header>
+<p class="note">Design preview — sample borrower, not live data</p>
+<main class="wrap">
+<section class="card">
+<h2>Hi Pat, here's your loan</h2>
+<p class="muted">Every step to closing. Green means done.</p>
+<div class="progress"><b style="width:54.5%"></b></div>
+<p class="count"><strong>6 of 11</strong> steps complete</p>
+<ol class="steps">
+<li class="step done"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="lbl">Application Complete</span></li>
+<li class="step done"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="lbl">Rate Locked<span class="sub">Lock expires Dec 18, 2026</span></span></li>
+<li class="step done"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="lbl">Disclosures Sent</span></li>
+<li class="step done"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="lbl">Submitted to Lender</span></li>
+<li class="step done"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="lbl">Approved w/ Conditions</span></li>
+<li class="step done"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="lbl">Appraisal</span></li>
+<li class="step"><span class="mk">7</span><span class="lbl">Closing Disclosure Signed</span></li>
+<li class="step"><span class="mk">8</span><span class="lbl">Cleared to Close</span></li>
+<li class="step"><span class="mk">9</span><span class="lbl">Loan Documents</span></li>
+<li class="step"><span class="mk">10</span><span class="lbl">Funded</span></li>
+<li class="step"><span class="mk">11</span><span class="lbl">$$ Wired</span></li>
+</ol>
+<div class="info">
+<div class="row"><span>Lender</span><span>UWM</span></div>
+<div class="row"><span>Your Loan Originator</span><span>Glenn Wilbor</span></div>
+<div class="row"><span>Your Loan Originator's Cell</span><a href="tel:858-449-0541">858-449-0541</a></div>
+<div class="row"><span>Email</span><a href="mailto:glenn.wilbor@americasbestlenders.com">glenn.wilbor@americasbestlenders.com</a></div>
+</div>
+<p class="updated">Last updated Nov 30, 2026, 9:00 PM</p>
+<button class="signout" type="button">Sign out</button>
+</section>
+</main>
+<div class="abl-fab">
+<a class="abl-fab-btn abl-call" href="tel:855-787-2378"><span aria-hidden="true">📞</span> Call</a>
+<button class="abl-fab-btn abl-chat" type="button"><span aria-hidden="true">💬</span> Live Chat</button>
+</div>
+</body>
+</html>
