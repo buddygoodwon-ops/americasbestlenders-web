@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — America's Best Lenders</title>
+<meta name="description" content="How America's Best Lenders collects, uses, shares and protects your information, including our 5-year encrypted record retention.">
+<link rel="icon" type="image/png" href="assets/abl-favicon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="ABL">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#b01227">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="floating-bar.css?v=4">
+<style>
+:root {
+--bg-0: #0b0f1e;
+--bg-1: #0f162c;
+--ink: #f5f7fc;
+--ink-dim: #98a2ba;
+--red: #d7263d;
+--red-bright: #ef3a50;
+--blue: #4f8ef7;
+--gradient: linear-gradient(90deg, var(--red), var(--blue));
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+margin: 0;
+padding: 0;
+background: var(--bg-0);
+color: var(--ink);
+font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+-webkit-font-smoothing: antialiased;
+}
+
+body {
+min-height: 100vh;
+background:
+radial-gradient(900px 500px at 85% -10%, rgba(79,142,247,.16), transparent 60%),
+radial-gradient(90% 60% at 10% 110%, rgba(215,38,61,.12), transparent 60%),
+var(--bg-0);
+overflow-x: hidden;
+}
+
+.page { max-width: 1400px; margin: 0 auto; padding: 40px 48px 56px; }
+
+/* ── Nav ─────────────────────────────── */
+.page-nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 24px;
+}
+.brand { display: flex; align-items: center; gap: 14px; }
+.abl-logo {
+display: block; height: auto; max-height: 325px; width: auto; max-width: 460px;
+margin-bottom: 10px;
+filter: drop-shadow(0 8px 24px rgba(0,0,0,.55));
+}
+.brand-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.brand-title {
+font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+font-size: 27px; letter-spacing: 0.015em; white-space: nowrap;
+}
+.brand-title .accent {
+background: linear-gradient(90deg, var(--red-bright), var(--blue));
+-webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.brand-sub {
+font-size: 9.8px; letter-spacing: 0.22em; color: var(--ink-dim);
+font-weight: 600; white-space: nowrap;
+}
+.brand-super {
+font-size: 11.5px; letter-spacing: 0.08em; font-weight: 700;
+margin-top: 2px; white-space: nowrap;
+background: linear-gradient(90deg, #4f8ef7, #9fc4ff);
+-webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.brand-guarantee-block {
+text-align: center;
+margin: 36px 0 0;
+}
+.brand-guarantee-block + .cta-row {
+margin-top: 14px;
+}
+.brand-guarantee-block .brand-sub {
+display: block;
+white-space: normal;
+}
+.brand-guarantee-block .brand-super {
+display: block;
+font-size: 26px;
+letter-spacing: 0.02em;
+margin-top: 10px;
+white-space: normal;
+background: linear-gradient(90deg, #4a90d9, #071c40);
+-webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.nav-links { display: flex; gap: 28px; align-items: center; }
+.nav-links a {
+color: var(--ink-dim); font-size: 14.6px; text-decoration: none;
+font-weight: 500; transition: color .15s ease;
+}
+.nav-links a:hover { color: var(--ink); }
+.nav-links a.nav-cta { color: var(--ink); font-weight: 600; }
+
+/* ── Hero (Wedge) ────────────────────── */
+.hero {
+display: grid;
+grid-template-columns: minmax(320px, 395px) 1fr;
+gap: 0;
+min-height: 660px;
+align-items: stretch;
+padding-top: 0;
+margin-top: -40px;
+position: relative;
+}
+.hero-left {
+background: #2b1d13 url('wood-bg.jpg') center/cover;
+padding: 88px 90px 40px 48px;
+margin-left: -48px;
+margin-top: 0;
+position: relative;
+z-index: 2;
+margin-right: -120px;
+clip-path: polygon(0 0, 100% 0, calc(100% - 120px) 100%, 0% 100%);
+display: flex;
+flex-direction: column;
+justify-content: center;
+box-shadow: inset 0 0 0 2000px rgba(20, 12, 6, .38);
+}
+.hero-brand { margin-bottom: 26px; }
+.hero-left h1 {
+font-family: 'Space Grotesk', sans-serif;
+font-size: clamp(38px, 4.6vw, 64.3px);
+line-height: 1.05;
+letter-spacing: -0.028em;
+font-weight: 700;
+margin: 0 0 20px;
+}
+.hero-left .usa-white { color: #ffffff; text-shadow: 0 2px 10px rgba(0,0,0,.45); }
+.hero-left .lede { color: #ffffff; text-shadow: 0 1px 6px rgba(0,0,0,.4); }
+.hero-left .feature strong { color: #ffffff; }
+.hero-left .feature p { color: #ffffff; }
+.hero-left .feature-icon { color: #ffffff; border-color: rgba(255, 255, 255, .45); }
+.hero-left .cta-note { color: #ffffff; }
+.hero-left .cta-note strong { color: #ffffff; }
+.hero-left .brand-title { color: #ffffff; text-shadow: 0 2px 8px rgba(0,0,0,.4); }
+.hero-left .brand-title .accent { background: none; -webkit-background-clip: initial; background-clip: initial; color: #ffffff; }
+.hero-left .brand-sub { color: #ffffff; opacity: .85; }
+.usa-red { color: #a10f22; }
+.usa-white { color: var(--ink); }
+.usa-blue { color: #1a4fb8; }
+.lede {
+font-size: 17.3px; color: var(--ink-dim); max-width: 560px;
+line-height: 1.6; margin: 0;
+}
+.features { display: flex; flex-direction: column; gap: 18px; margin-top: 32px; }
+.feature { display: flex; gap: 14px; align-items: flex-start; }
+.feature-icon {
+width: 42px; height: 42px; border-radius: 999px;
+border: 1px solid rgba(215, 38, 61, .55);
+display: grid; place-items: center; color: var(--ink);
+flex: 0 0 auto;
+}
+.feature-icon svg {
+width: 19px; height: 19px; stroke: currentColor; fill: none;
+stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
+.feature strong { font-size: 16.2px; font-weight: 600; }
+.feature p { color: var(--ink-dim); font-size: 14.4px; margin: 2px 0 0; line-height: 1.45; }
+
+.cta-row {
+margin-top: 36px;
+display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+}
+.cta-button {
+background: linear-gradient(135deg, #b01227, #6e0c19);
+color: #fff; padding: 15px 32px; border-radius: 999px;
+font-weight: 600; text-decoration: none; font-size: 16.2px;
+box-shadow: 0 10px 30px rgba(215, 38, 61, .35);
+transition: transform .15s ease, filter .15s ease;
+}
+.cta-button:hover { filter: brightness(1.08); }
+.cta-note { color: var(--ink-dim); font-size: 14.6px; }
+.cta-note strong { color: var(--ink); }
+.cta-note a { color: inherit; text-decoration: none; }
+
+.hero-photo-frame {
+clip-path: polygon(120px 0%, 100% 0%, 100% 100%, 0% 100%);
+min-height: 660px;
+display: flex;
+overflow: hidden;
+position: relative;
+z-index: 1;
+}
+.hero-photo-frame img {
+width: 100%; height: 100%; object-fit: cover;
+object-position: center right; display: block;
+}
+
+/* ── Get started band ────────────────── */
+.get-started {
+margin-top: 64px;
+background: var(--bg-1);
+border: 1px solid rgba(152, 162, 186, .18);
+border-radius: 24px;
+padding: 40px 44px;
+display: flex; align-items: center; justify-content: space-between;
+gap: 24px; flex-wrap: wrap;
+scroll-margin-top: 24px;
+}
+.get-started h2 {
+font-family: 'Space Grotesk', sans-serif;
+font-size: 32.2px; margin: 0 0 6px; letter-spacing: -0.02em;
+}
+.get-started p { margin: 0; color: var(--ink-dim); font-size: 15.3px; }
+.get-started .cta-row { margin-top: 0; }
+
+.legal {
+margin-top: 28px;
+color: rgba(152, 162, 186, .65);
+font-size: 11.4px; line-height: 1.6; text-align: center;
+}
+
+/* ── Mobile ──────────────────────────── */
+@media (max-width: 980px) {
+.abl-logo { max-height: 210px; max-width: 300px; }
+.page { padding: 20px 20px 28px; }
+.nav-links { display: none; }
+.hero {
+grid-template-columns: 1fr;
+min-height: auto;
+gap: 32px;
+padding-top: 28px;
+}
+.hero-left {
+clip-path: none;
+margin-right: 0;
+margin-left: 0;
+padding: 32px 28px;
+border-radius: 24px;
+box-shadow: 0 20px 50px rgba(0,0,0,.18);
+}
+.hero-left h1 { font-size: 42px; }
+.hero-photo-frame { clip-path: none; min-height: 360px; border-radius: 24px; }
+.get-started { padding: 24px 20px; flex-direction: column; align-items: flex-start; }
+}
+
+/* Comic superhero font on bullet headings */
+.feature strong { font-family: 'Bangers', Impact, sans-serif; font-weight: 400; letter-spacing: 0.04em; font-size: 21px; line-height: 1.1; }
+a.feature-link { color: inherit; text-decoration: none; border-radius: 12px; padding: 6px 8px; margin: -6px -8px; transition: background .15s ease; }
+a.feature-link:hover, a.feature-link:focus-visible { background: rgba(255,255,255,.08); }
+.feature-arrow { color: #ff4d5e; margin-left: 4px; }
+
+/* America's Best Guarantee headline in comic font */
+.hero h1 { font-family: 'Bangers', Impact, sans-serif; font-weight: 400; letter-spacing: 0.03em; }
+
+/* Black comic outline on Bangers text */
+.feature strong { text-shadow: -1.5px -1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px 1.5px 0 #000, 1.5px 1.5px 0 #000, 0 -1.5px 0 #000, 0 1.5px 0 #000, -1.5px 0 0 #000, 1.5px 0 0 #000, 2px 3px 0 #000; }
+.hero .hero-left h1, .hero .hero-left h1 span { text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000, 0 -2px 0 #000, 0 2px 0 #000, -2px 0 0 #000, 2px 0 0 #000, 3px 4px 0 #000; }
+
+/* Tagline matches "OR Call Us"; Super Powered matches logo BEST */
+.brand-guarantee-block .brand-sub, .brand-sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 14.6px; font-weight: 400; letter-spacing: normal; }
+.brand-guarantee-block .brand-super, .brand-super { display: inline-block; font-family: 'Bangers', Impact, sans-serif; font-weight: 400; font-size: 30px; letter-spacing: .03em; color: transparent; -webkit-text-fill-color: transparent; text-shadow: none;
+  background: linear-gradient(to bottom, #2bb4ee 0%, rgba(43,180,238,.85) 30%, rgba(43,180,238,0) 85%), radial-gradient(circle, #000 1.1px, transparent 1.5px) 0 0 / 5px 5px, linear-gradient(#2bb4ee, #1592d6);
+  -webkit-background-clip: text; background-clip: text;
+  filter: drop-shadow(2px 0 0 #000) drop-shadow(-2px 0 0 #000) drop-shadow(0 2px 0 #000) drop-shadow(0 -2px 0 #000) drop-shadow(3px 4px 0 #000); animation: none; }
+
+/* Guarantee headline: all white, comic outline */
+.hero .hero-left h1 { font-family: 'Bangers', Impact, sans-serif; font-weight: 400; letter-spacing: 0.02em; line-height: 1.05; }
+.hero .hero-left h1 span { color: #fff; -webkit-text-fill-color: #fff; background: none; text-shadow: -4px -4px 0 #000, 4px -4px 0 #000, -4px 4px 0 #000, 4px 4px 0 #000, 0 -4px 0 #000, 0 4px 0 #000, -4px 0 0 #000, 4px 0 0 #000, 6px 8px 0 #000; }
+</style>
+<link rel="canonical" href="https://americasbestlenders.com/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="America's Best Lenders">
+<meta property="og:title" content="Privacy Policy — America's Best Lenders">
+<meta property="og:description" content="How America's Best Lenders collects, uses, shares and protects your information, including our 5-year encrypted record retention.">
+<meta property="og:url" content="https://americasbestlenders.com/privacy/">
+<meta property="og:image" content="https://americasbestlenders.com/logos/americas-best-lenders-logo.png">
+<meta property="og:image:width" content="899">
+<meta property="og:image:height" content="636">
+<meta property="og:image:alt" content="America's Best Lenders logo">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Privacy Policy — America's Best Lenders">
+<meta name="twitter:description" content="How America's Best Lenders collects, uses, shares and protects your information, including our 5-year encrypted record retention.">
+<meta name="twitter:image" content="https://americasbestlenders.com/logos/americas-best-lenders-logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MortgageBroker",
+  "name": "America's Best Lenders",
+  "url": "https://americasbestlenders.com/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://americasbestlenders.com/logos/americas-best-lenders-logo.png",
+    "width": 1200,
+    "height": 1200,
+    "caption": "America's Best Lenders logo"
+  },
+  "image": "https://americasbestlenders.com/logos/americas-best-lenders-logo.png",
+  "slogan": "Truth. Value. and American Dream.",
+  "description": "America's Best Lenders shops a network of 50 lenders for HELOCs, purchase loans, cash-out refinance and Stated Income mortgages. Truth, Value and the American Dream.",
+  "telephone": "+1-855-787-2378",
+  "areaServed": {"@type": "Country", "name": "United States"},
+  "address": {"@type": "PostalAddress", "addressLocality": "San Diego", "addressRegion": "CA", "addressCountry": "US"},
+  "parentOrganization": {"@type": "Organization", "name": "KW Mortgage Enterprises Inc."},
+  "identifier": "NMLS 2282987",
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59"}]
+}
+</script>
+<style>
+.legal-doc{max-width:860px;margin:40px auto 32px;padding:44px 48px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.1);border-radius:24px;color:#d7dde8;font:16px/1.7 Inter,sans-serif}
+.legal-doc h1{font-family:"Space Grotesk",sans-serif;color:#fff;font-size:clamp(30px,4vw,44px);line-height:1.1;margin:0 0 8px}
+.legal-doc .eff{color:#a9b4c6;font-size:14px;margin:0 0 28px}
+.legal-doc h2{font-family:"Space Grotesk",sans-serif;color:#fff;font-size:21px;margin:34px 0 10px}
+.legal-doc p,.legal-doc li{margin:0 0 12px}
+.legal-doc ul{padding-left:22px;margin:0 0 14px}
+.legal-doc a{color:#2bb4ee}
+.legal-doc strong{color:#fff}
+@media (max-width:700px){.legal-doc{padding:28px 22px;margin:24px auto;border-radius:18px;font-size:15px}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<nav class="page-nav">
+<div class="nav-links" style="margin-left:auto;">
+<a href="index.html#features">Loan Products</a>
+</div>
+</nav>
+
+<section class="legal-doc">
+<h1>Privacy Policy</h1>
+<p class="eff">Effective December 2, 2026</p>
+<p>This Privacy Policy explains how America's Best Lenders, a division of KW Mortgage Enterprises Inc. ("America's Best Lenders," "we," "us"), collects, uses, shares and protects information through americasbestlenders.com, our quote and application forms, document upload, loan status and chat tools, and when you work with us on a mortgage loan.</p>
+<h2>1. Information we collect</h2>
+<ul>
+<li><strong>Information you give us:</strong> your name, email, phone number and address; details about the property and the loan you want; and messages you send us by chat, phone, text or email.</li>
+<li><strong>Loan application information:</strong> when you apply, employment, income, assets, debts, credit information, Social Security number, date of birth and the documents you upload.</li>
+<li><strong>Information from others, with your authorization:</strong> credit reports, and information from lenders, appraisers, title and escrow companies, insurance agents, employers and public records that we need to quote, process and close your loan.</li>
+<li><strong>Information collected automatically:</strong> basic technical data such as IP address, browser type, pages visited and timestamps, collected by our hosting, chat, form and scheduling providers.</li>
+</ul>
+<h2>2. How we use information</h2>
+<ul>
+<li>To answer your questions, give you rate quotes and shop your loan with our lenders.</li>
+<li>To process, underwrite and close your loan, and to send you loan status updates.</li>
+<li>To verify your identity, keep our services secure and prevent fraud.</li>
+<li>To contact you by phone, text and email about your request or loan.</li>
+<li>To meet legal, regulatory and record-keeping obligations.</li>
+<li>To operate and improve our website.</li>
+</ul>
+<h2>3. How we share information</h2>
+<p>We share information only as needed to serve you and as the law allows or requires:</p>
+<ul>
+<li><strong>Lenders and investors</strong> we present your loan to.</li>
+<li><strong>Service providers</strong> that help us run our business, under contracts that limit their use of it, for example: website hosting (Netlify), forms and loan status portal (Zite), workflow automation (Zapier), loan origination software (LendingPad), email (Microsoft 365), phone and text (RingCentral), live chat (Chatwoot) and scheduling (Calendly), plus credit, appraisal, title, escrow and e-signature providers.</li>
+<li><strong>When required by law,</strong> by our regulators, to protect rights and safety, or as part of a merger or sale of our business.</li>
+</ul>
+<p><strong>We do not sell personal information and do not share it for cross-context behavioral advertising.</strong> Information about your loan is also protected under the federal Gramm-Leach-Bliley Act, and you may receive a separate privacy notice from us or your lender as part of your loan.</p>
+<h2>4. Text messages and calls</h2>
+<p>If you give us your mobile number, you agree that we may call and text you about your inquiry and your loan, including loan status updates and login codes. Message frequency varies. Message and data rates may apply. Reply <strong>STOP</strong> to stop texts or <strong>HELP</strong> for help. Agreeing to texts is not a condition of getting a loan. We do not share your mobile number or text consent with third parties for their marketing.</p>
+<h2>5. Retention</h2>
+<p>As required by our regulators, the California Department of Real Estate (DRE) and the Nationwide Multistate Licensing System (NMLS), we keep loan files and related records, including applications, disclosures, documents and communications, for <strong>five (5) years</strong>. These records are <strong>encrypted and archived</strong>, with access limited to authorized staff. After the retention period, we securely delete them unless the law requires us to keep them longer. We keep other contact information for as long as needed to serve you and meet legal obligations.</p>
+<h2>6. Security</h2>
+<p>We use administrative, technical and physical safeguards appropriate to the sensitivity of the information, including encrypted connections, encrypted archives and limited access. No system is perfectly secure; if we learn of a security incident affecting your information, we will notify you as required by law.</p>
+<h2>7. Your choices and rights</h2>
+<p>You can ask us to access, correct or delete personal information we hold about you, and you can opt out of marketing emails, texts and calls at any time. California residents have the right to know what personal information we collect and how it is used and shared, to request access, correction and deletion, and not to be discriminated against for exercising these rights. Some information, including loan records we must keep under section 5 and information covered by the Gramm-Leach-Bliley Act, may be exempt from deletion. To make a request, call or email us; we will verify your request before acting on it.</p>
+<h2>8. Cookies</h2>
+<p>We use cookies and similar tools to keep the site working and to understand how it is used. You can block or delete cookies in your browser settings, though some features may not work without them.</p>
+<h2>9. Children</h2>
+<p>Our services are for adults and are not directed to anyone under 18. We do not knowingly collect their personal information.</p>
+<h2>10. Changes</h2>
+<p>We may update this policy. We will post the new version here with a new effective date.</p>
+<h2>11. Contact</h2>
+<p><strong>America's Best Lenders</strong>, a division of KW Mortgage Enterprises Inc.<br>NMLS #2282987 &bull; California DRE #02182832<br>Phone: <a href="tel:+18588322378">858-832-BEST (2378)</a><br>Email: <a href="mailto:glenn.wilbor@americasbestlenders.com">glenn.wilbor@americasbestlenders.com</a><br>License lookup: <a href="https://www.nmlsconsumeraccess.org/" target="_blank" rel="noopener">NMLS Consumer Access</a></p>
+</section>
+<div class="legal-row" style="display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;margin-top:28px">
+<p class="legal" style="margin:0;flex:1 1 420px">&copy; 2026 America's Best Lenders &bull; A division of KW Mortgage Enterprises Inc. &bull; Equal Housing Lender &bull; NMLS #2282987. DRE #02182832 &bull; <a href="/terms" style="color:inherit;text-decoration:underline">Terms of Service</a> &bull; <a href="/privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></p>
+<span class="legal-links" style="display:flex;gap:6px 20px;flex-wrap:wrap;align-items:center">
+<a class="legal-status" href="/status" style="color:#2bb4ee;font:600 12.5px Inter,sans-serif;text-decoration:none;white-space:nowrap">Loan Status &rarr;</a>
+<a class="legal-ai" href="/ai" style="color:#2bb4ee;font:600 12.5px Inter,sans-serif;text-decoration:none;white-space:nowrap">See Like AI MCP &rarr;</a>
+<a class="legal-lo" href="https://americasbestlenders.zite.so/lo-login" style="color:#2bb4ee;font:600 12.5px Inter,sans-serif;text-decoration:none;white-space:nowrap">Loan Officer Login &rarr;</a>
+</span>
+</div>
+
+<nav class="footer-bar" role="navigation" aria-label="App actions">
+<a class="footer-btn footer-btn-cta" aria-label="Book a Call" href="https://calendly.com/glenn-wilbor-americasbestlenders/30min" target="_blank" rel="noopener">Book a Call</a>
+<div class="fb-divider"></div>
+<a class="footer-btn" aria-label="Call" href="tel:+18588322378"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+<div class="fb-divider"></div>
+<a class="footer-btn" aria-label="Text" href="sms:+18588322378"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+<div class="fb-divider"></div>
+<a class="footer-btn" aria-label="Email" href="mailto:glenn.wilbor@birdrockfunding.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+</nav>
+<script src="floating-bar.js?v=4"></script>
+
+</body>
+</html>
