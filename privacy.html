@@ -317,20 +317,20 @@ a.feature-link:hover, a.feature-link:focus-visible { background: rgba(255,255,25
 }
 </script>
 <style>
-.legal-hero{grid-template-columns:1fr;min-height:auto}
-.legal-hero .hero-left{margin-right:0;padding:72px 160px 48px 48px}
-.legal-hero .legal-eff{color:#e9dccb;font:600 14px Inter,sans-serif;margin:6px 0 0}
-.legal-doc{max-width:none;margin:28px 0 32px;padding:48px 56px;background:url("wood-bg.jpg") center center / cover rgb(43,29,19);box-shadow:rgba(20,12,6,.72) 0 0 0 2000px inset;border-radius:24px;color:#f3ede4;font:16.5px/1.7 Inter,sans-serif}
-.legal-doc > *{max-width:860px}
-.legal-doc h2{font-family:"Bangers","Space Grotesk",sans-serif;color:#fff;font-weight:400;letter-spacing:.03em;font-size:30px;line-height:1.1;margin:36px 0 12px;text-shadow:-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000,2px 2px 0 #000,3px 4px 0 #000}
-.legal-doc h2:first-child{margin-top:0}
-.legal-doc p,.legal-doc li{margin:0 0 12px}
-.legal-doc ul{padding-left:22px;margin:0 0 14px}
+.legal-doc{max-width:none;margin:0 0 32px;padding:44px 56px 52px;background:url("wood-bg.jpg") center center / cover rgb(43,29,19);box-shadow:rgba(20,12,6,.6) 0 0 0 2000px inset;border-radius:24px;color:#f3ede4;font:16.5px/1.7 Inter,sans-serif}
+.legal-doc > *{max-width:860px;margin-left:auto;margin-right:auto}
+.legal-top{text-align:center;margin-bottom:34px}
+.legal-top .abl-logo{width:210px;max-width:60vw;height:auto;max-height:none;display:block;margin:0 auto}
+.legal-title{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.02em;font-size:clamp(30px,7vw,56px);line-height:1.05;margin:22px 0 8px;white-space:nowrap}
+.legal-title .usa-white{color:#fff;text-shadow:rgb(0,0,0) -4px -4px 0,rgb(0,0,0) 4px -4px 0,rgb(0,0,0) -4px 4px 0,rgb(0,0,0) 4px 4px 0,rgb(0,0,0) 0 -4px 0,rgb(0,0,0) 0 4px 0,rgb(0,0,0) -4px 0 0,rgb(0,0,0) 4px 0 0,rgb(0,0,0) 6px 8px 0}
+.legal-eff{color:#e9dccb;font:600 14px Inter,sans-serif;margin:0}
+.legal-doc h2{font-family:Bangers,Impact,sans-serif;color:#fff;font-weight:400;letter-spacing:.03em;font-size:30px;line-height:1.1;margin:36px auto 12px;text-shadow:-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000,2px 2px 0 #000,3px 4px 0 #000}
+.legal-doc p,.legal-doc li{margin-top:0;margin-bottom:12px}
+.legal-doc ul{padding-left:22px;margin-bottom:14px}
 .legal-doc li::marker{color:#e0243d}
 .legal-doc a{color:#4cc3f5}
 .legal-doc strong{color:#fff}
-@media (max-width:980px){.legal-hero .hero-left{padding:32px 28px}}
-@media (max-width:700px){.legal-doc{padding:28px 22px;margin:20px 0;border-radius:18px;font-size:15.5px}.legal-doc h2{font-size:25px}}
+@media (max-width:700px){.legal-doc{padding:28px 20px 36px;border-radius:18px;font-size:15.5px}.legal-doc h2{font-size:25px}.legal-top .abl-logo{width:170px}}
 </style>
 </head>
 <body>
@@ -342,18 +342,14 @@ a.feature-link:hover, a.feature-link:focus-visible { background: rgba(255,255,25
 </div>
 </nav>
 
-<section class="hero legal-hero">
-<div class="hero-left">
-<a href="index.html" class="brand hero-brand" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;">
+<section class="legal-doc">
+<div class="legal-top">
+<a href="index.html" class="brand hero-brand" style="display:flex;justify-content:center;align-items:center;text-decoration:none;color:inherit;">
 <img class="abl-logo" src="logos/americas-best-lenders-logo.png" alt="America's Best Lenders logo - Truth, Value and the American Dream. Mortgage lender shopping for HELOCs, purchase loans, cash-out refinance and Stated Income loans in San Diego CA." width="400" height="400" fetchpriority="high">
 </a>
-<h1><span class="usa-white">Privacy</span><br><span class="usa-blue">Policy.</span></h1>
-<p class="lede">How America's Best Lenders collects, uses, shares and protects your information.</p>
+<h1 class="legal-title"><span class="usa-white">Privacy Policy.</span></h1>
 <p class="legal-eff">Effective December 2, 2026</p>
 </div>
-</section>
-
-<section class="legal-doc">
 <p>This Privacy Policy explains how America's Best Lenders, a division of KW Mortgage Enterprises Inc. ("America's Best Lenders," "we," "us"), collects, uses, shares and protects information through americasbestlenders.com, our quote and application forms, document upload, loan status and chat tools, and when you work with us on a mortgage loan.</p>
 <h2>1. Information we collect</h2>
 <ul>
@@ -394,7 +390,7 @@ a.feature-link:hover, a.feature-link:focus-visible { background: rgba(255,255,25
 <h2>10. Changes</h2>
 <p>We may update this policy. We will post the new version here with a new effective date.</p>
 <h2>11. Contact</h2>
-<p><strong>America's Best Lenders</strong>, a division of KW Mortgage Enterprises Inc.<br>NMLS #2282987 &bull; California DRE #02182832<br>Phone: <a href="tel:+18588322378">858-832-BEST (2378)</a><br>Email: <a href="mailto:glenn.wilbor@americasbestlenders.com">glenn.wilbor@americasbestlenders.com</a><br>License lookup: <a href="https://www.nmlsconsumeraccess.org/" target="_blank" rel="noopener">NMLS Consumer Access</a></p>
+<p><strong>America's Best Lenders</strong>, a division of KW Mortgage Enterprises Inc.<br>NMLS #2282987 &bull; California DRE #02182832<br>Phone: <a href="tel:+18588322378">858-832-BEST (2378)</a><br>Email: <a href="mailto:glenn.wilbor@americasbestlenders.com">glenn.wilbor@americasbestlenders.com</a><br>License lookup: <a href="https://www.nmlsconsumeraccess.org/" target="_blank" rel="noopener">NMLS Consumer Access</a><br>DRE license lookup: <a href="https://pplinfo.dre.ca.gov/License/SearchByNameAndCity?name=KW%20Mort" target="_blank" rel="noopener">DRE.CA.GOV</a></p>
 </section>
 <div class="legal-row" style="display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;margin-top:28px">
 <p class="legal" style="margin:0;flex:1 1 420px">&copy; 2026 America's Best Lenders &bull; A division of KW Mortgage Enterprises Inc. &bull; Equal Housing Lender &bull; NMLS #2282987. DRE #02182832 &bull; <a href="/terms" style="color:inherit;text-decoration:underline">Terms of Service</a> &bull; <a href="/privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></p>
