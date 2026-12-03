@@ -314,6 +314,22 @@ a.feature-link:hover, a.feature-link:focus-visible { background: rgba(255,255,25
 .hero .hero-left h1 .usa-white { color: #fff; text-shadow: -3px -3px 0 #000, 3px -3px 0 #000, -3px 3px 0 #000, 3px 3px 0 #000, 0 -3px 0 #000, 0 3px 0 #000, -3px 0 0 #000, 3px 0 0 #000, 5px 6px 0 #000; }
 .hero .hero-left h1 .tagline-sm { letter-spacing: 0.02em; }
 </style>
+<style>
+/* Home: video sits on the wood, right of the hero text (same as LO Home) */
+.hero-left{background-attachment:fixed}
+.hero-photo-frame{background:url("wood-bg.jpg") center center / cover fixed rgb(43,29,19);box-shadow:rgba(20,12,6,.38) 0 0 0 2000px inset;align-items:center;justify-content:center;padding:32px 32px 32px 140px}
+.hero-photo-frame .lo-video{display:block;height:auto;width:auto;max-width:100%;max-height:1000px;aspect-ratio:9/16;border-radius:16px;background:#000;box-shadow:0 14px 36px rgba(0,0,0,.55)}
+@media (max-width: 980px) and (min-width: 700px){
+.hero{grid-template-columns:1fr 430px;gap:0}
+.hero-left{border-radius:24px 0 0 24px;box-shadow:rgba(20,12,6,.38) 0 0 0 2000px inset}
+.hero-photo-frame{min-height:0;height:100%;border-radius:0 24px 24px 0;padding:20px 20px 20px 4px}
+.hero-photo-frame .lo-video{max-height:780px;width:100%}
+}
+@media (max-width: 699px){
+.hero-photo-frame{min-height:0;padding:16px}
+.hero-photo-frame .lo-video{max-height:85vh}
+}
+</style>
 </head>
 <body>
 <div class="page">
@@ -367,7 +383,7 @@ a.feature-link:hover, a.feature-link:focus-visible { background: rgba(255,255,25
 
 <div class="hero-photo">
 <div class="hero-photo-frame">
-<img src="assets/hero.jpg" alt="Mortgage superheroes at work">
+<video class="lo-video" src="assets/lo-home-video.mp4" poster="assets/lo-home-video-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="America's Best Lenders: Super Powered"></video>
 </div>
 </div>
 </section>
