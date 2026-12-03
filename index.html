@@ -321,6 +321,17 @@ a.feature-link:hover, a.feature-link:focus-visible { background: rgba(255,255,25
 .brand-guarantee-block + .cta-row{margin-top:30px}
 /* Home: phone number in the bottom Get Started box in white and bold */
 .get-started .cta-note a[href^="tel:"]{color:#fff;font-weight:700}
+/* Home: phone-style frame around the video (silver body, black screen border, side buttons) */
+.phone{position:relative;display:inline-block;padding:9px;border-radius:58px;background:linear-gradient(145deg,#fbfcfd 0%,#c9ccd1 18%,#eef0f3 34%,#a7abb2 52%,#e6e8eb 70%,#b4b8be 86%,#f3f4f6 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.85),inset 0 0 0 2px rgba(0,0,0,.18),0 22px 48px rgba(0,0,0,.6)}
+.phone-screen{position:relative;background:#000;border-radius:50px;padding:11px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.phone .lo-video{border-radius:40px !important;box-shadow:none !important;display:block}
+.phone-island{position:absolute;top:22px;left:50%;transform:translateX(-50%);width:30%;max-width:110px;height:26px;border-radius:20px;background:#000;z-index:2;pointer-events:none}
+.phone-btn{position:absolute;width:5px;border-radius:3px;background:linear-gradient(90deg,#8d9198,#e9ebee 45%,#a3a7ad);box-shadow:0 0 0 .5px rgba(0,0,0,.25)}
+.phone-action{left:-4px;top:15%;height:5%}
+.phone-vol-up{left:-4px;top:23%;height:9%}
+.phone-vol-down{left:-4px;top:34%;height:9%}
+.phone-side{right:-4px;top:26%;height:14%}
+@media (max-width:699px){.phone{padding:7px;border-radius:46px}.phone-screen{padding:8px;border-radius:40px}.phone .lo-video{border-radius:32px !important}.phone-island{top:16px;height:20px}}
 .hero-left{background-attachment:fixed}
 .hero-photo-frame{background:url("wood-bg.jpg") center center / cover fixed rgb(43,29,19);box-shadow:rgba(20,12,6,.38) 0 0 0 2000px inset;align-items:center;justify-content:center;padding:32px 32px 32px 140px}
 .hero-photo-frame .lo-video{display:block;height:auto;width:auto;max-width:100%;max-height:1000px;aspect-ratio:9/16;border-radius:16px;background:#000;box-shadow:0 14px 36px rgba(0,0,0,.55)}
