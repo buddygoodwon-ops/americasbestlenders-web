@@ -114,3 +114,6 @@ margin:0 2px;
 .footer-btn-cta{ width:auto; padding:0 11px; font-size:11.5px; height:34px; }
 .fb-divider{ display:none; }
 }
+
+/* Room at the bottom of every page so the footer can scroll above the floating bar */
+body { padding-bottom: 110px; }
