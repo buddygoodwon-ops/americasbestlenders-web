@@ -326,7 +326,9 @@ a.feature-link:hover, a.feature-link:focus-visible { background: rgba(255,255,25
 .hero-photo-frame .lo-video{max-height:780px;width:100%}
 }
 @media (max-width: 699px){
-.hero-photo-frame{min-height:0;padding:16px}
+.hero{gap:0}
+.hero-left{border-radius:24px 24px 0 0;box-shadow:rgba(20,12,6,.38) 0 0 0 2000px inset}
+.hero-photo-frame{min-height:0;padding:4px 16px 24px;border-radius:0 0 24px 24px}
 .hero-photo-frame .lo-video{max-height:85vh}
 }
 </style>
@@ -444,6 +446,10 @@ window.chatwootSettings = {
     document.head.appendChild(st);
   }
 })(document,"script");
+</script>
+<script>
+/* Home: line the top of the video up with the top of the headline (desktop and tablet) */
+(function(){function a(){var f=document.querySelector(".hero-photo-frame"),h=document.querySelector(".hero-left h1"),v=document.querySelector(".hero-photo-frame .lo-video");if(!f||!h||!v)return;if(window.innerWidth<700){f.style.alignItems="";f.style.paddingTop="";v.style.maxHeight="";return}f.style.alignItems="flex-start";f.style.paddingTop="0px";var d=Math.max(0,Math.round(h.getBoundingClientRect().top-f.getBoundingClientRect().top));f.style.paddingTop=d+"px";v.style.maxHeight=Math.max(320,Math.min(window.innerWidth>980?1000:780,f.clientHeight-d-40))+"px"}window.addEventListener("load",a);window.addEventListener("resize",a);document.readyState!=="loading"?a():document.addEventListener("DOMContentLoaded",a)})();
 </script>
 </body>
 </html>
