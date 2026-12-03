@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Production and Processing — America's Best Lenders</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="America's Best Lenders shops a network of 48 lenders for HELOCs, purchase loans, cash-out refinance and Stated Income mortgages. Truth, Value and the American Dream.">
+<link rel="icon" type="image/png" href="assets/abl-favicon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="ABL">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#b01227">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="floating-bar.css?v=6">
+<style>
+:root {
+--bg-0: #0b0f1e;
+--bg-1: #0f162c;
+--ink: #f5f7fc;
+--ink-dim: #98a2ba;
+--red: #d7263d;
+--red-bright: #ef3a50;
+--blue: #4f8ef7;
+--gradient: linear-gradient(90deg, var(--red), var(--blue));
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+margin: 0;
+padding: 0;
+background: var(--bg-0);
+color: var(--ink);
+font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+-webkit-font-smoothing: antialiased;
+}
+
+body {
+min-height: 100vh;
+background:
+radial-gradient(900px 500px at 85% -10%, rgba(79,142,247,.16), transparent 60%),
+radial-gradient(90% 60% at 10% 110%, rgba(215,38,61,.12), transparent 60%),
+var(--bg-0);
+overflow-x: hidden;
+}
+
+.page { max-width: 1400px; margin: 0 auto; padding: 40px 48px 56px; }
+
+/* ── Nav ─────────────────────────────── */
+.page-nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 24px;
+}
+.brand { display: flex; align-items: center; gap: 14px; }
+.abl-logo {
+display: block; height: auto; max-height: 325px; width: auto; max-width: 460px;
+margin-bottom: 10px;
+filter: drop-shadow(0 8px 24px rgba(0,0,0,.55));
+}
+.brand-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.brand-title {
+font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+font-size: 27px; letter-spacing: 0.015em; white-space: nowrap;
+}
+.brand-title .accent {
+background: linear-gradient(90deg, var(--red-bright), var(--blue));
+-webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.brand-sub {
+font-size: 9.8px; letter-spacing: 0.22em; color: var(--ink-dim);
+font-weight: 600; white-space: nowrap;
+}
+.brand-super {
+font-size: 11.5px; letter-spacing: 0.08em; font-weight: 700;
+margin-top: 2px; white-space: nowrap;
+background: linear-gradient(90deg, #4f8ef7, #9fc4ff);
+-webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.brand-guarantee-block {
+text-align: center;
+margin: 36px 0 0;
+}
+.brand-guarantee-block + .cta-row {
+margin-top: 14px;
+}
+.brand-guarantee-block .brand-sub {
+display: block;
+white-space: normal;
+}
+.brand-guarantee-block .brand-super {
+display: block;
+font-size: 26px;
+letter-spacing: 0.02em;
+margin-top: 10px;
+white-space: normal;
+background: linear-gradient(90deg, #4a90d9, #071c40);
+-webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.nav-links { display: flex; gap: 28px; align-items: center; }
+.nav-links a {
+color: var(--ink-dim); font-size: 14.6px; text-decoration: none;
+font-weight: 500; transition: color .15s ease;
+}
+.nav-links a:hover { color: var(--ink); }
+.nav-links a.nav-cta { color: var(--ink); font-weight: 600; }
+
+/* ── Hero (Wedge) ────────────────────── */
+.hero {
+display: grid;
+grid-template-columns: minmax(320px, 395px) 1fr;
+gap: 0;
+min-height: 660px;
+align-items: stretch;
+padding-top: 0;
+margin-top: -40px;
+position: relative;
+}
+.hero-left {
+background: #2b1d13 url('wood-bg.jpg') center/cover;
+padding: 88px 90px 40px 48px;
+margin-left: -48px;
+margin-top: 0;
+position: relative;
+z-index: 2;
+margin-right: -120px;
+clip-path: polygon(0 0, 100% 0, calc(100% - 120px) 100%, 0% 100%);
+display: flex;
+flex-direction: column;
+justify-content: center;
+box-shadow: inset 0 0 0 2000px rgba(20, 12, 6, .38);
+}
+.hero-brand { margin-bottom: 26px; }
+.hero-left h1 {
+font-family: 'Space Grotesk', sans-serif;
+font-size: clamp(30px, 3.85vw, 52px);
+line-height: 1.06;
+letter-spacing: -0.03em;
+font-weight: 700;
+margin: 0 0 20px;
+}
+.hero-left .usa-white { color: #ffffff; text-shadow: 0 2px 10px rgba(0,0,0,.45); }
+.hero-left .lede { color: #ffffff; text-shadow: 0 1px 6px rgba(0,0,0,.4); }
+.hero-left .feature strong { color: #ffffff; }
+.hero-left .feature p { color: #ffffff; }
+.hero-left .feature-icon { color: #ffffff; border-color: rgba(255, 255, 255, .45); }
+.hero-left .cta-note { color: #ffffff; }
+.hero-left .cta-note strong { color: #ffffff; }
+.hero-left .brand-title { color: #ffffff; text-shadow: 0 2px 8px rgba(0,0,0,.4); }
+.hero-left .brand-title .accent { background: none; -webkit-background-clip: initial; background-clip: initial; color: #ffffff; }
+.hero-left .brand-sub { color: #ffffff; opacity: .85; }
+.usa-red { color: #a10f22; }
+.usa-white { color: var(--ink); }
+.usa-blue { color: #1a4fb8; }
+.lede {
+font-size: 17.3px; color: var(--ink-dim); max-width: 560px;
+line-height: 1.6; margin: 0;
+}
+.features { display: flex; flex-direction: column; gap: 18px; margin-top: 32px; }
+.feature { display: flex; gap: 14px; align-items: flex-start; }
+.feature-icon {
+width: 42px; height: 42px; border-radius: 999px;
+border: 1px solid rgba(215, 38, 61, .55);
+display: grid; place-items: center; color: var(--ink);
+flex: 0 0 auto;
+}
+.feature-icon svg {
+width: 19px; height: 19px; stroke: currentColor; fill: none;
+stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
+.feature strong { font-size: 16.2px; font-weight: 600; }
+.feature p { color: var(--ink-dim); font-size: 14.4px; margin: 2px 0 0; line-height: 1.45; }
+
+.cta-row {
+margin-top: 36px;
+display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+}
+.cta-button {
+background: linear-gradient(135deg, #b01227, #6e0c19);
+color: #fff; padding: 15px 32px; border-radius: 999px;
+font-weight: 600; text-decoration: none; font-size: 16.2px;
+box-shadow: 0 10px 30px rgba(215, 38, 61, .35);
+transition: transform .15s ease, filter .15s ease;
+}
+.cta-button:hover { filter: brightness(1.08); }
+.cta-note { color: var(--ink-dim); font-size: 14.6px; }
+.cta-note strong { color: var(--ink); }
+.cta-note a { color: inherit; text-decoration: none; }
+
+.hero-photo-frame {
+clip-path: polygon(120px 0%, 100% 0%, 100% 100%, 0% 100%);
+min-height: 660px;
+display: flex;
+overflow: hidden;
+position: relative;
+z-index: 1;
+}
+.hero-photo-frame img {
+width: 100%; height: 100%; object-fit: cover;
+object-position: center right; display: block;
+}
+
+/* ── Get started band ────────────────── */
+.get-started {
+margin-top: 64px;
+background: var(--bg-1);
+border: 1px solid rgba(152, 162, 186, .18);
+border-radius: 24px;
+padding: 40px 44px;
+display: flex; align-items: center; justify-content: space-between;
+gap: 24px; flex-wrap: wrap;
+scroll-margin-top: 24px;
+}
+.get-started h2 {
+font-family: 'Space Grotesk', sans-serif;
+font-size: 32.2px; margin: 0 0 6px; letter-spacing: -0.02em;
+}
+.get-started p { margin: 0; color: var(--ink-dim); font-size: 15.3px; }
+.get-started .cta-row { margin-top: 0; }
+
+.legal {
+margin-top: 28px;
+color: rgba(152, 162, 186, .65);
+font-size: 11.4px; line-height: 1.6; text-align: center;
+}
+
+/* ── Mobile ──────────────────────────── */
+@media (max-width: 980px) {
+.abl-logo { max-height: 210px; max-width: 300px; }
+.page { padding: 20px 20px 28px; }
+.nav-links { display: none; }
+.hero {
+grid-template-columns: 1fr;
+min-height: auto;
+gap: 32px;
+padding-top: 28px;
+}
+.hero-left {
+clip-path: none;
+margin-right: 0;
+margin-left: 0;
+padding: 32px 28px;
+border-radius: 24px;
+box-shadow: 0 20px 50px rgba(0,0,0,.18);
+}
+.hero-left h1 { font-size: 42px; }
+.hero-photo-frame { clip-path: none; min-height: 360px; border-radius: 24px; }
+.get-started { padding: 24px 20px; flex-direction: column; align-items: flex-start; }
+}
+
+/* Comic superhero font on bullet headings */
+.feature strong { font-family: 'Bangers', Impact, sans-serif; font-weight: 400; letter-spacing: 0.04em; font-size: 21px; line-height: 1.1; }
+a.feature-link { color: inherit; text-decoration: none; border-radius: 12px; padding: 6px 8px; margin: -6px -8px; transition: background .15s ease; }
+a.feature-link:hover, a.feature-link:focus-visible { background: rgba(255,255,255,.08); }
+.feature-arrow { color: #ff4d5e; margin-left: 4px; }
+
+/* Black comic outline on Bangers text */
+.feature strong { text-shadow: -1.5px -1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px 1.5px 0 #000, 1.5px 1.5px 0 #000, 0 -1.5px 0 #000, 0 1.5px 0 #000, -1.5px 0 0 #000, 1.5px 0 0 #000, 2px 3px 0 #000; }
+</style>
+<link rel="canonical" href="https://americasbestlenders.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="America's Best Lenders">
+<meta property="og:title" content="America's Best Lenders — Truth, Value and the American Dream.">
+<meta property="og:description" content="America's Best Lenders shops a network of 48 lenders for HELOCs, purchase loans, cash-out refinance and Stated Income mortgages. Truth, Value and the American Dream.">
+<meta property="og:url" content="https://americasbestlenders.com/">
+<meta property="og:image" content="https://americasbestlenders.com/logos/americas-best-lenders-logo.png">
+<meta property="og:image:width" content="899">
+<meta property="og:image:height" content="636">
+<meta property="og:image:alt" content="America's Best Lenders logo">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="America's Best Lenders — Truth, Value and the American Dream.">
+<meta name="twitter:description" content="America's Best Lenders shops a network of 48 lenders for HELOCs, purchase loans, cash-out refinance and Stated Income mortgages. Truth, Value and the American Dream.">
+<meta name="twitter:image" content="https://americasbestlenders.com/logos/americas-best-lenders-logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MortgageBroker",
+  "name": "America's Best Lenders",
+  "url": "https://americasbestlenders.com/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://americasbestlenders.com/logos/americas-best-lenders-logo.png",
+    "width": 1200,
+    "height": 1200,
+    "caption": "America's Best Lenders logo"
+  },
+  "image": "https://americasbestlenders.com/logos/americas-best-lenders-logo.png",
+  "slogan": "Truth. Value. and American Dream.",
+  "description": "America's Best Lenders shops a network of 48 lenders for HELOCs, purchase loans, cash-out refinance and Stated Income mortgages. Truth, Value and the American Dream.",
+  "telephone": "+1-855-787-2378",
+  "areaServed": {"@type": "Country", "name": "United States"},
+  "address": {"@type": "PostalAddress", "addressLocality": "San Diego", "addressRegion": "CA", "addressCountry": "US"},
+  "parentOrganization": {"@type": "Organization", "name": "KW Mortgage Enterprises Inc."},
+  "identifier": "NMLS 2282987",
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59"}]
+}
+</script>
+<style id="tagline-fit">.hero-left h1 .nowrap{white-space:nowrap}.hero-left h1 .tagline-sm{font-size:.78em;letter-spacing:-0.02em}@media(max-width:980px){.hero-left h1{font-size:clamp(26px,7.4vw,40px)}}
+/* Tagline matches "OR Call Us"; Super Powered matches logo BEST */
+.brand-guarantee-block .brand-sub, .brand-sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 14.6px; font-weight: 400; letter-spacing: normal; }
+.brand-guarantee-block .brand-super, .brand-super { display: inline-block; font-family: 'Bangers', Impact, sans-serif; font-weight: 400; font-size: 30px; letter-spacing: .03em; color: transparent; -webkit-text-fill-color: transparent; text-shadow: none;
+  background: linear-gradient(to bottom, #2bb4ee 0%, rgba(43,180,238,.85) 30%, rgba(43,180,238,0) 85%), radial-gradient(circle, #000 1.1px, transparent 1.5px) 0 0 / 5px 5px, linear-gradient(#2bb4ee, #1592d6);
+  -webkit-background-clip: text; background-clip: text;
+  filter: drop-shadow(2px 0 0 #000) drop-shadow(-2px 0 0 #000) drop-shadow(0 2px 0 #000) drop-shadow(0 -2px 0 #000) drop-shadow(3px 4px 0 #000); animation: none; }
+
+/* Home hero tagline: logo (Bangers) font, white with black comic outline */
+.hero .hero-left h1 { font-family: 'Bangers', Impact, sans-serif; font-weight: 400; letter-spacing: 0.03em; line-height: 1.05; }
+.hero .hero-left h1 .usa-white { color: #fff; text-shadow: -3px -3px 0 #000, 3px -3px 0 #000, -3px 3px 0 #000, 3px 3px 0 #000, 0 -3px 0 #000, 0 3px 0 #000, -3px 0 0 #000, 3px 0 0 #000, 5px 6px 0 #000; }
+.hero .hero-left h1 .tagline-sm { letter-spacing: 0.02em; }
+</style>
+<style>
+/* LO Home: video sits on the wood, right of the bullet points */
+.hero-left{background-attachment:fixed}
+.hero-photo-frame{background:url("wood-bg.jpg") center center / cover fixed rgb(43,29,19);box-shadow:rgba(20,12,6,.38) 0 0 0 2000px inset;align-items:center;justify-content:center;padding:32px 32px 32px 140px}
+.hero-photo-frame .lo-video{display:block;height:auto;width:auto;max-width:100%;max-height:1000px;aspect-ratio:9/16;border-radius:16px;background:#000;box-shadow:0 14px 36px rgba(0,0,0,.55)}
+@media (max-width: 980px) and (min-width: 700px){
+.hero{grid-template-columns:1fr 430px;gap:0}
+.hero-left{border-radius:24px 0 0 24px;box-shadow:rgba(20,12,6,.38) 0 0 0 2000px inset}
+.hero-photo-frame{min-height:0;height:100%;border-radius:0 24px 24px 0;padding:20px 20px 20px 4px}
+.hero-photo-frame .lo-video{max-height:780px;width:100%}
+}
+@media (max-width: 699px){
+.hero-photo-frame{min-height:0;padding:16px}
+.hero-photo-frame .lo-video{max-height:85vh}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<nav class="page-nav">
+<div class="nav-links" style="margin-left:auto;">
+<a href="index.html">Main Site</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="hero-left">
+<a href="index.html" class="brand hero-brand" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;">
+<img class="abl-logo" src="logos/americas-best-lenders-logo.png" alt="America's Best Lenders logo - Truth, Value and the American Dream. Mortgage lender shopping for HELOCs, purchase loans, cash-out refinance and Stated Income loans in San Diego CA." width="400" height="400" fetchpriority="high">
+</a>
+<h1><span class="usa-white">Production</span><br><span class="usa-white">&amp; Processing</span></h1>
+<p class="lede">Escrow, insurance and closing tools to move a loan from approval to funding.</p>
+
+<div class="features" id="features">
+<a class="feature feature-link" href="https://americasbestlenders.zite.so/impounds" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+<div class="feature-icon"><svg viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 6.5h8"/><path d="M8 11h.01M12 11h.01M16 11h.01M8 14.5h.01M12 14.5h.01M16 14.5h.01M8 18h.01M12 18h4"/></svg></div>
+<div><strong>Escrow Calculator<span class="feature-arrow"> &rarr;</span></strong><p>Figure monthly taxes and insurance for the impound account.</p></div>
+</a>
+<a class="feature feature-link" href="https://americasbestlenders.zite.so/upload" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+<div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 2.5l7.5 3v6c0 4.6-3.2 8.4-7.5 10-4.3-1.6-7.5-5.4-7.5-10v-6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+<div><strong>Update Insurance<span class="feature-arrow"> &rarr;</span></strong><p>Send the borrower's insurance agent and policy details.</p></div>
+</a>
+<a class="feature feature-link" href="#closing" style="text-decoration:none;color:inherit;">
+<div class="feature-icon"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="16" rx="2"/><path d="M8 2.5v4M16 2.5v4M3.5 9.5h17"/><path d="M9 15l2 2 4-4"/></svg></div>
+<div><strong>Closing<span class="feature-arrow"> &rarr;</span></strong><p>Closing date, documents and funding details. <em style="opacity:.7">(Coming soon)</em></p></div>
+</a>
+</div>
+
+<div class="cta-row">
+<a class="cta-button" href="/lo-home">&larr; Loan Officer Home</a>
+<div class="cta-note">Questions? Call <a href="tel:+18588322378">858-832-BEST</a></div>
+</div>
+</div>
+
+<div class="hero-photo">
+<div class="hero-photo-frame">
+<video class="lo-video" src="assets/lo-home-video.mp4" poster="assets/lo-home-video-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="America's Best Lenders: Super Powered"></video>
+</div>
+</div>
+</section>
+
+<section class="get-started" id="get-started">
+<div>
+<h2>Send Your Borrower a Link</h2>
+<p>Application, document upload and loan status: everything your borrower needs, ready to share.</p>
+</div>
+<div class="cta-row">
+<a class="cta-button" href="https://americasbestlenders.zite.so" target="_blank" rel="noopener">Super Simple App</a>
+<div class="cta-note"><a href="https://americasbestlenders.zite.so/upload" target="_blank" rel="noopener">Upload Docs</a> &bull; <a href="/status" target="_blank" rel="noopener">Loan Status</a></div>
+</div>
+</section>
+
+<div class="legal-row" style="display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;margin-top:28px">
+<p class="legal" style="margin:0;flex:1 1 420px">&copy; 2026 America's Best Lenders &bull; A division of KW Mortgage Enterprises Inc. &bull; Equal Housing Lender &bull; NMLS #2282987. DRE #02182832 &bull; <a href="/terms" style="color:inherit;text-decoration:underline">Terms of Service</a> &bull; <a href="/privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></p>
+<span class="legal-links" style="display:flex;gap:6px 20px;flex-wrap:wrap;align-items:center">
+<a class="legal-status" href="/status" style="color:#2bb4ee;font:600 12.5px Inter,sans-serif;text-decoration:none;white-space:nowrap">Loan Status &rarr;</a>
+<a class="legal-ai" href="/ai" style="color:#2bb4ee;font:600 12.5px Inter,sans-serif;text-decoration:none;white-space:nowrap">See Like AI MCP &rarr;</a>
+<a class="legal-lo" href="https://americasbestlenders.zite.so/lo-login" style="color:#2bb4ee;font:600 12.5px Inter,sans-serif;text-decoration:none;white-space:nowrap">Loan Officer Login &rarr;</a>
+</span>
+</div>
+
+<nav class="footer-bar" role="navigation" aria-label="App actions">
+<a class="footer-btn footer-btn-cta" aria-label="Book a Call" href="https://calendly.com/glenn-wilbor-americasbestlenders/30min" target="_blank" rel="noopener">Book a Call</a>
+<div class="fb-divider"></div>
+<a class="footer-btn" aria-label="Call" href="tel:+18588322378"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+<div class="fb-divider"></div>
+<a class="footer-btn" aria-label="Text" href="sms:+18588322378"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+<div class="fb-divider"></div>
+<a class="footer-btn" aria-label="Email" href="mailto:glenn.wilbor@birdrockfunding.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+</nav>
+<script src="floating-bar.js?v=4"></script>
+
+<script>
+window.chatwootSettings = {
+  launcherTitle: "Chat with Buddy",
+  position: 'right',
+  locale: 'en',
+  darkMode: 'dark',
+  type: 'standard'
+};
+(function(d,t) {
+  var BASE_URL="https://app.chatwoot.com";
+  var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+  g.src=BASE_URL+"/packs/js/sdk.js";
+  g.async = true;
+  s.parentNode.insertBefore(g,s);
+  g.onload=function(){
+    window.chatwootSDK.run({
+      websiteToken: '4bAXzTu3uVYbiDebQqBAkNG9',
+      baseUrl: BASE_URL
+    });
+    var st = document.createElement('style');
+    st.textContent = '#chatwoot_widget_launcher, .woot-widget-bubble, .chatwoot-launcher, ' +
+      '.woot-widget-bubble-icon { background: linear-gradient(135deg, #b01227, #6e0c19) !important; border-radius: 14px; }';
+    document.head.appendChild(st);
+  }
+})(document,"script");
+</script>
+</body>
+</html>
