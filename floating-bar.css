@@ -116,4 +116,4 @@ margin:0 2px;
 }
 
 /* Room at the bottom of every page so the footer can scroll above the floating bar */
-body { padding-bottom: 110px; }
+html body { padding-bottom: 110px; }
