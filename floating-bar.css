@@ -118,3 +118,9 @@ margin:0 2px;
 
 /* Room at the bottom of every page so the footer can scroll above the floating bar */
 html body { padding-bottom: 110px; }
+
+/* Footer links (Loan Status, See Like AI MCP, Loan Officer Login) on one line on phones */
+@media (max-width: 699px){
+  .legal-links{ flex-wrap:nowrap !important; justify-content:space-between !important; gap:8px !important; width:100%; }
+  .legal-links a{ white-space:nowrap !important; font-size:clamp(10px, 3.05vw, 12.5px) !important; }
+}
