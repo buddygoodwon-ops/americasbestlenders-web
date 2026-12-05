@@ -1,3 +1,31 @@
+/* Microsoft Advertising UET tag (America's Best Lenders, tag ID 187303306) + lead click events */
+(function () {
+  if (/\/(lo-home|production-processing)/i.test(location.pathname)) return; /* skip loan officer pages */
+  (function (w, d, t, u, o) {
+    w[u] = w[u] || [], o.ts = (new Date).getTime();
+    var n = d.createElement(t);
+    n.src = "https://bat.bing.net/bat.js?ti=" + o.ti + ("uetq" != u ? "&q=" + u : ""),
+    n.async = 1, n.onload = n.onreadystatechange = function () {
+      var s = this.readyState;
+      s && "loaded" !== s && "complete" !== s ||
+      (o.q = w[u], w[u] = new UET(o), w[u].push("pageLoad"), n.onload = n.onreadystatechange = null);
+    };
+    var i = d.getElementsByTagName(t)[0];
+    i.parentNode.insertBefore(n, i);
+  })(window, document, "script", "uetq", { ti: "187303306", enableAutoSpaTracking: true });
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var h = a.getAttribute("href") || "";
+    window.uetq = window.uetq || [];
+    if (/zite\.so/i.test(h) && !/lo-login|upload/i.test(h)) {
+      window.uetq.push("event", "apply_click", { event_category: "lead", event_label: h });
+    } else if (/^tel:/i.test(h)) {
+      window.uetq.push("event", "call_click", { event_category: "lead", event_label: h });
+    }
+  }, true);
+})();
+
 /* Floating pill footer bar — shared behavior (Glenn 9/3)
    Active-state toggle, home-aware highlight, Share via Web Share API with clipboard fallback. */
 (function () {
