@@ -83,3 +83,39 @@
   s.defer = true;
   document.head.appendChild(s);
 })();
+
+/* Phone swipe: left = next loan page, right = previous (same order as the home page bullets) */
+(function () {
+  var pages = ["/", "/heloc", "/purchase-loans", "/non-qm-loans", "/cash-out-refinance"];
+  var p = location.pathname.replace(/\.html$/i, "").replace(/\/index$/i, "/").replace(/(.)\/$/, "$1");
+  var i = pages.indexOf(p === "" ? "/" : p);
+  if (i < 0 || !("ontouchstart" in window)) return;
+  var sx = 0, sy = 0, st = 0, ok = false;
+  function skip(t) {
+    for (var n = t; n && n !== document.body; n = n.parentElement) {
+      var tag = n.tagName;
+      if (/^(INPUT|TEXTAREA|SELECT|IFRAME)$/.test(tag) || n.isContentEditable) return true;
+      if (n.scrollWidth > n.clientWidth + 4 && /(auto|scroll)/.test(getComputedStyle(n).overflowX)) return true;
+    }
+    return false;
+  }
+  document.addEventListener("touchstart", function (e) {
+    var t = e.touches[0];
+    ok = e.touches.length === 1 && window.innerWidth <= 980 &&
+         t.clientX > 24 && t.clientX < window.innerWidth - 24 && !skip(e.target);
+    sx = t.clientX; sy = t.clientY; st = Date.now();
+  }, { passive: true });
+  document.addEventListener("touchend", function (e) {
+    if (!ok) return;
+    ok = false;
+    var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+    if (Math.abs(dx) < 70 || Math.abs(dy) > Math.abs(dx) * 0.6 || Date.now() - st > 800) return;
+    var n = (i + (dx < 0 ? 1 : -1) + pages.length) % pages.length;
+    var b = document.body;
+    b.style.transition = "transform .22s ease-in, opacity .22s ease-in";
+    b.style.transform = "translateX(" + (dx < 0 ? "-" : "") + "40%)";
+    b.style.opacity = "0";
+    setTimeout(function () { location.href = pages[n]; }, 200);
+  }, { passive: true });
+  window.addEventListener("pageshow", function () { document.body.style.transform = ""; document.body.style.opacity = ""; document.body.style.transition = ""; });
+})();
