@@ -92,8 +92,28 @@
   if (i < 0 || !("ontouchstart" in window)) return;
   var N = pages.length, nextU = pages[(i + 1) % N], prevU = pages[(i - 1 + N) % N];
   var b = document.body, de = document.documentElement;
+  /* if the swipe started on the phone video, open the next page at its phone video too */
+  function scrollPhone() {
+    var fr = document.querySelector(".hero-photo-frame"); if (!fr) return;
+    var r = fr.getBoundingClientRect(), y = window.scrollY + r.top - Math.max(0, (window.innerHeight - r.height) / 2);
+    var sb = de.style.scrollBehavior; de.style.scrollBehavior = "auto"; window.scrollTo(0, Math.max(0, y)); de.style.scrollBehavior = sb;
+  }
+  function goPhone() {
+    var f = null; try { f = sessionStorage.getItem("ablSwipeTo"); sessionStorage.removeItem("ablSwipeTo"); } catch (e) {}
+    if (f !== "phone") return;
+    scrollPhone();
+    var y0 = window.scrollY;
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (Math.abs(window.scrollY - y0) < 2) scrollPhone(); });
+  }
+  function inPhone(t) {
+    var fr = document.querySelector(".hero-photo-frame"); if (!fr) return false;
+    if (t && fr.contains(t)) return true;
+    var r = fr.getBoundingClientRect(), mid = window.innerHeight / 2;
+    return r.top < mid && r.bottom > mid;
+  }
   /* slide in if we arrived by a swipe */
   function slideIn() {
+  goPhone();
   var dir = null; try { dir = sessionStorage.getItem("ablSwipe"); sessionStorage.removeItem("ablSwipe"); } catch (e) {}
   if (dir && !document.prerendering) {
     b.style.transition = "none";
@@ -105,7 +125,7 @@
   }
   }
   /* a prerendered page is already drawn, so just clear the flag when it is shown */
-  if (document.prerendering) document.addEventListener("prerenderingchange", function () { try { sessionStorage.removeItem("ablSwipe"); } catch (e) {} }, { once: true });
+  if (document.prerendering) document.addEventListener("prerenderingchange", function () { goPhone(); try { sessionStorage.removeItem("ablSwipe"); } catch (e) {} }, { once: true });
   else slideIn();
   /* preload neighbors: prerender where supported (Chrome), prefetch everywhere else */
   function preload() {
@@ -123,7 +143,7 @@
   if (document.readyState === "complete") setTimeout(preload, 300); else window.addEventListener("load", function () { setTimeout(preload, 300); });
   de.style.overflowX = "hidden";
   b.style.touchAction = "pan-y pinch-zoom";
-  var sx = 0, sy = 0, st = 0, ok = false, dragging = false, dx = 0, W = 1;
+  var sx = 0, sy = 0, st = 0, ok = false, dragging = false, dx = 0, W = 1, startT = null;
   function skip(t) {
     for (var n = t; n && n !== b; n = n.parentElement) {
       if (/^(INPUT|TEXTAREA|SELECT|IFRAME)$/.test(n.tagName) || n.isContentEditable) return true;
@@ -132,7 +152,7 @@
     return false;
   }
   document.addEventListener("touchstart", function (e) {
-    var t = e.touches[0]; W = window.innerWidth;
+    var t = e.touches[0]; W = window.innerWidth; startT = e.target;
     ok = e.touches.length === 1 && W <= 980 && t.clientX > 20 && t.clientX < W - 20 && !skip(e.target);
     dragging = false; dx = 0; sx = t.clientX; sy = t.clientY; st = Date.now();
   }, { passive: true });
@@ -153,7 +173,7 @@
     var v = Math.abs(dx) / Math.max(1, Date.now() - st);
     if (Math.abs(dx) < W * 0.25 && !(Math.abs(dx) > 40 && v > 0.4)) { settle(); return; }
     var next = dx < 0;
-    try { sessionStorage.setItem("ablSwipe", next ? "next" : "prev"); } catch (e) {}
+    try { sessionStorage.setItem("ablSwipe", next ? "next" : "prev"); if (inPhone(startT)) sessionStorage.setItem("ablSwipeTo", "phone"); } catch (e) {}
     b.style.transition = "transform .14s ease-out";
     b.style.transform = "translateX(" + (next ? -W : W) + "px)";
     location.href = next ? nextU : prevU;
