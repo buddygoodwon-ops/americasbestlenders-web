@@ -424,31 +424,7 @@ a.feature-link:hover, a.feature-link:focus-visible { background: rgba(255,255,25
 </nav>
 <script src="floating-bar.js?v=4"></script>
 
-<script>
-window.chatwootSettings = {
-  launcherTitle: "Chat with Buddy",
-  position: 'right',
-  locale: 'en',
-  darkMode: 'dark',
-  type: 'standard'
-};
-(function(d,t) {
-  var BASE_URL="https://app.chatwoot.com";
-  var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
-  g.src=BASE_URL+"/packs/js/sdk.js";
-  g.async = true;
-  s.parentNode.insertBefore(g,s);
-  g.onload=function(){
-    window.chatwootSDK.run({
-      websiteToken: '4bAXzTu3uVYbiDebQqBAkNG9',
-      baseUrl: BASE_URL
-    });
-    var st = document.createElement('style');
-    st.textContent = '#chatwoot_widget_launcher, .woot-widget-bubble, .chatwoot-launcher, ' +
-      '.woot-widget-bubble-icon { background: linear-gradient(135deg, #b01227, #6e0c19) !important; border-radius: 14px; }';
-    document.head.appendChild(st);
-  }
-})(document,"script");
-</script>
+
+<script src="live-chat.js?v=1" defer></script>
 </body>
 </html>

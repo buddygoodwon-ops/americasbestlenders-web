@@ -102,7 +102,7 @@ margin:0 2px;
 }
 @media (max-width: 480px){
 .footer-bar{ bottom:18px; padding:8px 8px; gap:3px; left:50%; transform:translateX(-50%); max-width:calc(100vw - 24px); } /* centered on phones */
-.woot-widget-bubble{ bottom:88px !important; } /* chat bubble sits just above the bar on phones so they never overlap */
+/* Chatwoot removed 12/10/2026 — HERO live-chat launcher (live-chat.js) self-positions above the bar on phones (bottom:86px) */
 .footer-btn{ width:38px; height:38px; flex:0 0 auto; }
 .footer-btn svg{ width:18px; height:18px; }
 .footer-btn-cta{ width:auto; flex:0 0 auto; padding:0 14px; font-size:12.5px; height:36px; }
