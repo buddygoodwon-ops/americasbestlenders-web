@@ -1,0 +1,11 @@
+# robots.txt — America's Best Lenders
+# https://americasbestlenders.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Non-public / preview page
+Disallow: /status-preview.html
+
+# Sitemap
+Sitemap: https://americasbestlenders.com/sitemap.xml
