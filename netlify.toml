@@ -1,7 +1,7 @@
 [build]
   publish = "."
-  
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+
+# NOTE: The old catch-all SPA redirect (/* -> /index.html 200) was removed so that
+# unknown URLs return a real 404 (404.html) instead of a 200 soft-404 of the homepage.
+# Clean URLs (e.g. /heloc, /ai) continue to work via Netlify Pretty URLs (heloc.html, ai.html).
+# Custom redirects (/status, /mcpserver, etc.) remain in _redirects.
