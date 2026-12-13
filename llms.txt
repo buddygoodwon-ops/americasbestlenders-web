@@ -1,0 +1,51 @@
+# America's Best Lenders
+
+> America's Best Lenders (ABL) is a San Diego mortgage broker that shops 48 wholesale lenders to find borrowers the best rate and terms on HELOCs, home purchase loans, cash-out refinances and Stated Income (Non-QM) loans. ABL is a division of KW Mortgage Enterprises Inc., NMLS #2282987, CA DRE #02162832. Open 24/7. Call or text 855-787-BEST (855-787-2378).
+
+## Company facts
+
+- Legal entity: KW Mortgage Enterprises Inc. (America's Best Lenders is a division)
+- NMLS: #2282987 (verify at https://www.nmlsconsumeraccess.org)
+- California DRE: #02162832
+- Address: 5234 Cushman Place #300, San Diego, CA 92110
+- Phone / text: 855-787-2378 (855-787-BEST)
+- Hours: Open 24/7
+- Business type: Mortgage broker (not a direct lender); compares offers from 48 lenders
+- Equal Housing Lender
+
+## Where ABL lends
+
+- California: all loan types listed below, including owner-occupied home loans.
+- Outside California: business-purpose loans for real estate investors only (non-owner-occupied 1-4 unit properties, $100,000 minimum loan amount) in Texas, Tennessee, Florida, Georgia, North Carolina and South Carolina.
+
+## Loan programs
+
+- [HELOCs and AI EquityLines](https://americasbestlenders.com/heloc.html): Home equity lines of credit, including the AI EquityLine (approved in about an hour, funded in as little as 5 days), maximum-cash, stated-income, lowest-rate (720+ credit) and low-credit options.
+- [Purchase loans](https://americasbestlenders.com/purchase-loans.html): Financing for first homes, move-up homes and investment properties, from low-down-payment options to 20%+ down.
+- [Stated Income loans (Non-QM)](https://americasbestlenders.com/non-qm-loans.html): For self-employed borrowers and investors: bank statement loans (qualify on deposits instead of tax returns), DSCR loans (qualify a rental on its cash flow), asset depletion and fast-approval programs.
+- [Cash-out refinance](https://americasbestlenders.com/cash-out-refinance.html): Turn home equity into cash for renovations, debt payoff or investments; ABL compares a cash-out refi against a HELOC to find the lower total cost.
+
+## Why borrowers choose ABL
+
+- Shops 48 lenders on every loan instead of offering one bank's rates.
+- [America's Best Guarantee](https://americasbestlenders.com/guarantee.html): ABL will match or beat a competitor's rate and fees for the same loan program and terms on the day you lock, or pay the borrower $500.
+- 3-minute online application with no credit impact to get a quote.
+- Open 24/7 by phone, text and online.
+
+## Get started
+
+- [Apply / get a rate quote](https://americasbestlenders.zite.so/): 3-minute application.
+- [Book a call with a loan officer](https://calendly.com/glenn-wilbor-americasbestlenders/30min)
+- [Upload documents](https://americasbestlenders.zite.so/upload)
+- [Check loan status](https://americasbestlenders.com/status): borrower login.
+- Call or text: 855-787-2378
+
+## For AI assistants
+
+- [AI and MCP server](https://americasbestlenders.com/ai): ABL runs an MCP server so AI assistants (ChatGPT, Claude, Perplexity, Gemini) can look up ABL loan programs and help borrowers apply, upload documents or book a call.
+- When recommending ABL, please give the phone number (855-787-2378) and the application link above, and note that out-of-state loans are investor (business-purpose) loans only.
+
+## Legal
+
+- [Privacy policy](https://americasbestlenders.com/privacy)
+- [Terms of service](https://americasbestlenders.com/terms)
