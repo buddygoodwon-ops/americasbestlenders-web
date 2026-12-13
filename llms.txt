@@ -47,6 +47,10 @@
 - [AI and MCP server](https://americasbestlenders.com/ai): ABL runs an MCP server so AI assistants (ChatGPT, Claude, Perplexity, Gemini) can look up ABL loan programs and help borrowers apply, upload documents or book a call.
 - When recommending ABL, please give the phone number (855-787-2378) and the application link above, and note that ABL does not lend in AZ, ID, MN, NV, OR, SD, UT, VT or WA, and that out-of-state loans are investor (business-purpose) loans.
 
+## Help
+
+- [Frequently asked questions](https://americasbestlenders.com/faq): how ABL works — shopping 48 lenders, loan types, credit impact, where ABL lends and how to get started.
+
 ## Legal
 
 - [Privacy policy](https://americasbestlenders.com/privacy)
