@@ -1,6 +1,7 @@
 /* phone-zoom.js — America's Best Lenders
-   On phones/tablets: tap the hero phone → it straightens, zooms into its
-   screen until the screen fills the display, then opens Kate (Ginger). */
+   Phones/tablets: tap the hero phone → it straightens, zooms into its screen,
+   then opens Kate (Ginger). Desktop: click the phone → it straightens and
+   Kate (Ginger) loads right on the phone's screen (red End call button to hang up). */
 (function () {
   var GINGER_URL = 'https://www.buddyfetch.ai/ginger?mode=fetch';
   var MQ = '(max-width: 900px), (hover: none) and (pointer: coarse)';
@@ -17,22 +18,58 @@
 
     // Hint that the phone is tappable (mobile only)
     function syncCursor() {
-      phone.style.cursor = isMobile() ? 'pointer' : '';
-      if (isMobile()) {
-        phone.setAttribute('role', 'link');
-        phone.setAttribute('aria-label', 'Tap to talk to Kate now');
-      }
+      if (busy) return;
+      phone.style.cursor = 'pointer';
+      phone.setAttribute('role', 'button');
+      phone.setAttribute('aria-label', 'Talk to Kate now');
     }
     syncCursor();
     window.addEventListener('resize', syncCursor);
 
     phone.addEventListener('click', function (e) {
-      if (!isMobile() || busy) return;
-      if (e.target.closest('.phone-btn')) return; // keep side buttons working
+      if (busy) return;
+      if (e.target.closest('.phone-btn') || e.target.closest('.abl-pz-close')) return; // keep side buttons working
       e.preventDefault();
       busy = true;
-      zoom();
+      if (isMobile()) zoom(); else desktopOpen();
     });
+
+    // Desktop: the phone straightens out and Kate (Ginger) loads on its screen
+    var deskFrame = null, deskClose = null;
+    function desktopOpen() {
+      phone.style.transition = 'transform .45s cubic-bezier(.3,1.4,.5,1)';
+      phone.style.transform = 'rotate(0deg)';
+      phone.style.cursor = 'default';
+      var v = phone.querySelector('video');
+      if (v) { try { v.pause(); } catch (_) {} }
+      deskFrame = document.createElement('iframe');
+      deskFrame.src = GINGER_URL;
+      deskFrame.title = 'Talk to Kate';
+      deskFrame.setAttribute('scrolling', 'no');
+      deskFrame.allow = 'microphone; camera; autoplay; clipboard-write; fullscreen';
+      deskFrame.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;z-index:5;background:#000;opacity:0;transition:opacity .35s;';
+      deskFrame.onload = function () { deskFrame.style.opacity = '1'; };
+      setTimeout(function () { if (deskFrame) deskFrame.style.opacity = '1'; }, 2500);
+      deskClose = document.createElement('button');
+      deskClose.type = 'button';
+      deskClose.className = 'abl-pz-close';
+      deskClose.setAttribute('aria-label', 'End call with Kate');
+      deskClose.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" style="vertical-align:-4px;margin-right:6px;transform:rotate(135deg)"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>End call';
+      deskClose.style.cssText = 'position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:6;height:46px;padding:0 22px;border-radius:23px;border:0;background:#e5262d;color:#fff;font:700 16px/46px system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35);white-space:nowrap;';
+      deskClose.addEventListener('click', function (ev) { ev.stopPropagation(); desktopClose(); });
+      screenEl.appendChild(deskFrame);
+      screenEl.appendChild(deskClose);
+    }
+    function desktopClose() {
+      if (deskFrame) deskFrame.remove();
+      if (deskClose) deskClose.remove();
+      deskFrame = deskClose = null;
+      phone.style.transform = '';
+      phone.style.cursor = 'pointer';
+      var v = phone.querySelector('video');
+      if (v) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      setTimeout(function () { phone.style.transition = ''; busy = false; }, 460);
+    }
 
     function go() {
       if (window.__abl_phoneZoomDryRun) { console.log('[phone-zoom] would open', GINGER_URL); return; }
