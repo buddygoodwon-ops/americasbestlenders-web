@@ -35,10 +35,13 @@
     });
 
     // Desktop: the phone straightens out and Kate (Ginger) loads on its screen
-    var deskFrame = null, deskClose = null;
+    var deskFrame = null, deskClose = null, savedTransform = '';
     function desktopOpen() {
-      phone.style.transition = 'transform .45s cubic-bezier(.3,1.4,.5,1)';
-      phone.style.transform = 'rotate(0deg)';
+      savedTransform = phone.style.transform;
+      var straight = (savedTransform || '').replace(/rotate\([^)]*\)/, 'rotate(0deg)');
+      if (straight.indexOf('rotate(') < 0) straight = 'rotate(0deg) ' + straight;
+      phone.style.setProperty('transition', 'transform .45s cubic-bezier(.3,1.4,.5,1)', 'important');
+      phone.style.setProperty('transform', straight, 'important');
       phone.style.cursor = 'default';
       var v = phone.querySelector('video');
       if (v) { try { v.pause(); } catch (_) {} }
@@ -64,11 +67,12 @@
       if (deskFrame) deskFrame.remove();
       if (deskClose) deskClose.remove();
       deskFrame = deskClose = null;
-      phone.style.transform = '';
+      phone.style.removeProperty('transform');
+      phone.style.transform = savedTransform;
       phone.style.cursor = 'pointer';
       var v = phone.querySelector('video');
       if (v) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-      setTimeout(function () { phone.style.transition = ''; busy = false; }, 460);
+      setTimeout(function () { phone.style.removeProperty('transition'); busy = false; }, 460);
     }
 
     function go() {
