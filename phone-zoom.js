@@ -1,6 +1,6 @@
 /* phone-zoom.js — America's Best Lenders
    Phones/tablets: tap the hero phone → it straightens, zooms into its screen,
-   then opens Kate (Ginger). Desktop: click the phone → it straightens and
+   then Kate (Ginger) opens full screen on top — still on our site. Desktop: click the phone → it straightens and
    Kate (Ginger) loads right on the phone's screen (red End call button to hang up). */
 (function () {
   var GINGER_URL = 'https://www.buddyfetch.ai/ginger?mode=fetch';
@@ -34,6 +34,16 @@
       if (isMobile()) zoom(); else desktopOpen();
     });
 
+    function makeEndButton(pos) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'abl-pz-close';
+      b.setAttribute('aria-label', 'End call with Kate');
+      b.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" style="vertical-align:-4px;margin-right:6px;transform:rotate(135deg)"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>End call';
+      b.style.cssText = pos + 'height:46px;padding:0 22px;border-radius:23px;border:0;background:#e5262d;color:#fff;font:700 16px/46px system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35);white-space:nowrap;';
+      return b;
+    }
+
     // Desktop: the phone straightens out and Kate (Ginger) loads on its screen
     var deskFrame = null, deskClose = null, savedTransform = '';
     function desktopOpen() {
@@ -53,12 +63,7 @@
       deskFrame.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;z-index:5;background:#000;opacity:0;transition:opacity .35s;';
       deskFrame.onload = function () { deskFrame.style.opacity = '1'; };
       setTimeout(function () { if (deskFrame) deskFrame.style.opacity = '1'; }, 2500);
-      deskClose = document.createElement('button');
-      deskClose.type = 'button';
-      deskClose.className = 'abl-pz-close';
-      deskClose.setAttribute('aria-label', 'End call with Kate');
-      deskClose.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" style="vertical-align:-4px;margin-right:6px;transform:rotate(135deg)"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>End call';
-      deskClose.style.cssText = 'position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:6;height:46px;padding:0 22px;border-radius:23px;border:0;background:#e5262d;color:#fff;font:700 16px/46px system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35);white-space:nowrap;';
+      deskClose = makeEndButton('position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:6;');
       deskClose.addEventListener('click', function (ev) { ev.stopPropagation(); desktopClose(); });
       screenEl.appendChild(deskFrame);
       screenEl.appendChild(deskClose);
@@ -81,7 +86,7 @@
     }
 
     function zoom() {
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return go();
+      var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
       var vw = window.innerWidth, vh = window.innerHeight;
       var r = phone.getBoundingClientRect();
@@ -130,24 +135,63 @@
 
       var a1 = clone.animate(
         [{ transform: tilt }, { transform: 'rotate(0deg) scale(1.04)' }],
-        { duration: 380, easing: 'cubic-bezier(.3,1.4,.5,1)', fill: 'forwards' });
+        { duration: calm ? 200 : 380, easing: 'cubic-bezier(.3,1.4,.5,1)', fill: 'forwards' });
       back.animate([{ opacity: 0 }, { opacity: .55 }], { duration: 380, fill: 'forwards' });
 
       a1.onfinish = function () {
         clone.animate(
           [{ transform: 'rotate(0deg) scale(1.04)' },
            { transform: 'translate(' + dx + 'px,' + dy + 'px) scale(' + k + ')' }],
-          { duration: 650, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'forwards' });
+          { duration: calm ? 300 : 650, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'forwards' });
         back.animate([{ opacity: .55 }, { opacity: 1 }], { duration: 650, fill: 'forwards' });
         var a3 = label.animate([{ opacity: 0 }, { opacity: 1 }],
           { duration: 300, delay: 450, fill: 'forwards' });
-        a3.onfinish = function () { setTimeout(go, 150); };
+        a3.onfinish = function () { setTimeout(openOverlay, 150); };
       };
+
+      // Kate opens on top of the zoomed-in screen, still on americasbestlenders.com
+      var frame = null, endBtn = null, closing = false;
+      function openOverlay() {
+        if (window.__abl_phoneZoomDryRun) { console.log('[phone-zoom] would open', GINGER_URL); return; }
+        frame = document.createElement('iframe');
+        frame.src = GINGER_URL;
+        frame.title = 'Talk to Kate';
+        frame.setAttribute('scrolling', 'no');
+        frame.allow = 'microphone; camera; autoplay; clipboard-write; fullscreen';
+        frame.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;border:0;z-index:2147483003;background:#000;opacity:0;transition:opacity .35s;';
+        frame.onload = function () { frame.style.opacity = '1'; label.style.display = 'none'; };
+        setTimeout(function () { if (frame) { frame.style.opacity = '1'; label.style.display = 'none'; } }, 3000);
+        endBtn = makeEndButton('position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:2147483004;');
+        endBtn.addEventListener('click', function () { endCall(true); });
+        document.body.appendChild(frame);
+        document.body.appendChild(endBtn);
+        document.documentElement.style.overflow = 'hidden';
+        try { history.pushState({ ablKate: 1 }, ''); } catch (_) {}
+        window.addEventListener('popstate', onPop);
+      }
+      function onPop() { endCall(false); }
+      function endCall(fromButton) {
+        if (closing) return; closing = true;
+        window.removeEventListener('popstate', onPop);
+        if (fromButton) { try { if (history.state && history.state.ablKate) history.back(); } catch (_) {} }
+        if (frame) frame.remove();
+        if (endBtn) endBtn.remove();
+        frame = endBtn = null;
+        label.style.opacity = '0';
+        document.documentElement.style.overflow = '';
+        // zoom back out to the phone
+        var out = clone.animate(
+          [{ transform: 'translate(' + dx + 'px,' + dy + 'px) scale(' + k + ')' }, { transform: tilt }],
+          { duration: calm ? 250 : 550, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'forwards' });
+        back.animate([{ opacity: 1 }, { opacity: 0 }], { duration: calm ? 250 : 550, fill: 'forwards' });
+        out.onfinish = reset;
+      }
 
       // Reset if the user comes back with the Back button
       function reset() {
         [back, clone, label].forEach(function (n) { if (n.parentNode) n.parentNode.removeChild(n); });
-        phone.style.visibility = ''; busy = false;
+        phone.style.visibility = ''; busy = false; closing = false;
+        var pv = phone.querySelector('video'); if (pv) { var pp = pv.play(); if (pp && pp.catch) pp.catch(function () {}); }
       }
       window.__abl_phoneZoomReset = reset;
       window.addEventListener('pageshow', function (ev) { if (ev.persisted) reset(); }, { once: true });
